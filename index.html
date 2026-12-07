@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Agency (ક્રિષ્ના એજન્સી) | Authorized Beverage &amp; Campa Cola Distributor in Mundra</title>
+  <meta name="description" content="Krishna Agency (ક્રિષ્ના એજન્સી) — Authorized Beverage Distributor in Vardhaman Nagar, Old Port Road, Mundra-370421, Gujarat. Wholesale & event supply of Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink & Packaged Water. Website made by Areex Cloud Team." />
+
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans & Noto Sans Gujarati -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Outfit"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            gujarati: ['"Noto Sans Gujarati"', 'sans-serif'],
+          },
+          colors: {
+            midnight: '#0B0F19',
+            surface: '#131A2B',
+            campa: {
+              purple: '#7C3AED',
+              orange: '#FF6B00',
+              lime: '#84CC16',
+              cyan: '#06B6D4',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7C3AED;
+    }
+
+    /* Glassmorphism Navbar & Cards */
+    .glass-nav {
+      background: rgba(11, 15, 25, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .glass-card {
+      background: rgba(19, 26, 43, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Animated Rising Carbonation Bubbles */
+    .bubble-container {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .fizz-bubble {
+      position: absolute;
+      bottom: -40px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      animation: riseFizz linear infinite;
+    }
+    @keyframes riseFizz {
+      0% {
+        transform: translateY(0) translateX(0) scale(0.85);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.75;
+      }
+      50% {
+        transform: translateY(-45vh) translateX(12px) scale(1);
+      }
+      85% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-95vh) translateX(-10px) scale(1.15);
+        opacity: 0;
+      }
+    }
+
+    /* Floating Can / Bottle Animation */
+    @keyframes floatBottle {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    .animate-bottle {
+      animation: floatBottle 4.5s ease-in-out infinite;
+    }
+
+    /* Dynamic Glow Transition */
+    .glow-transition {
+      transition: background 0.6s ease, box-shadow 0.6s ease, border-color 0.6s ease;
+    }
+  </style>
+</head>
+<body class="bg-midnight text-slate-100 font-sans antialiased selection:bg-violet-600 selection:text-white overflow-x-hidden">
+
+  <!-- ==================== 1. TOP ANNOUNCEMENT & LIVE STATUS BAR ==================== -->
+  <div class="bg-gradient-to-r from-violet-950 via-slate-900 to-orange-950 text-xs sm:text-sm py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 font-bold text-amber-300">
+          <i data-lucide="zap" class="w-4 h-4 text-orange-400"></i>
+          Authorized Beverage &amp; Campa Cola Distributor
+        </span>
+        <span class="hidden md:inline text-slate-600">•</span>
+        <span class="hidden md:inline text-slate-300">Hariom Residency, Old Port Road, Mundra-370421</span>
+      </div>
+
+      <div class="flex items-center gap-3 ml-auto">
+        <!-- Dynamic Live Open/Closed Pill (IST) -->
+        <span id="live-status-pill" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+          <span id="live-status-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="live-status-text">Checking Hours...</span>
+        </span>
+        <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-orange-300 hover:text-white transition">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Justdial Profile</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. STICKY GLASS NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-4">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-600 via-orange-500 to-amber-500 flex items-center justify-center shadow-lg shadow-violet-600/30 group-hover:scale-105 transition-transform">
+            <!-- Custom Fizzy Bottle + Crown SVG -->
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3V2z" fill="rgba(255,255,255,0.2)"/>
+              <path d="M9 12h6" />
+              <circle cx="11" cy="16" r="0.8" fill="currentColor" />
+              <circle cx="13.5" cy="14.5" r="0.8" fill="currentColor" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-display font-extrabold text-lg sm:text-xl text-white tracking-tight group-hover:text-orange-400 transition">
+              KRISHNA AGENCY
+            </div>
+            <div class="font-gujarati text-xs font-bold text-amber-400">
+              ક્રિષ્ના એજન્સી • મુન્દ્રા
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+          <a href="#home" class="hover:text-white transition">Home</a>
+          <a href="#lineup" class="hover:text-white transition">Beverage Lineup</a>
+          <a href="#fleet" class="hover:text-white transition">Fleet &amp; Wholesale</a>
+          <a href="#inquiry" class="hover:text-white transition">Bulk Rate Inquiry</a>
+          <a href="#location" class="hover:text-white transition">Godown Location</a>
+        </nav>
+
+        <!-- Right CTA Buttons -->
+        <div class="flex items-center gap-2.5">
+          <a href="#inquiry" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 text-sm font-extrabold shadow-lg shadow-orange-500/25 transition">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>Bulk / Shop Rate</span>
+          </a>
+
+          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 text-sm font-bold transition">
+            <i data-lucide="phone-call" class="w-4 h-4 text-emerald-400"></i>
+            <span>Call via Justdial</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white transition">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-t border-white/10 px-4 pt-2 pb-5 shadow-2xl">
+      <div class="flex flex-col space-y-1 text-sm font-semibold text-slate-200">
+        <a href="#home" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Home</a>
+        <a href="#lineup" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Beverage Lineup</a>
+        <a href="#fleet" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Fleet &amp; Wholesale</a>
+        <a href="#inquiry" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Bulk Rate Inquiry</a>
+        <a href="#location" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Godown Location</a>
+        <div class="pt-2 flex gap-2">
+          <a href="#inquiry" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 text-slate-950 font-extrabold">Get Bulk Rates</a>
+          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-violet-600 text-white font-bold">Justdial Call</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION WITH FIZZY BUBBLES & FLAVOR SWITCHER ==================== -->
+  <section id="home" class="relative overflow-hidden pt-12 pb-20 sm:pt-16 sm:pb-28 border-b border-white/10">
+    <!-- Animated Carbonation Bubbles -->
+    <div id="bubble-container" class="bubble-container"></div>
+
+    <!-- Dynamic Ambient Glow Orbs -->
+    <div id="hero-glow-1" class="glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full bg-violet-600/30 blur-[120px] pointer-events-none"></div>
+    <div id="hero-glow-2" class="glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-orange-500/25 blur-[130px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs sm:text-sm font-bold text-amber-300">
+            <span class="w-2 h-2 rounded-full bg-orange-400 animate-ping"></span>
+            <span>AUTHORIZED BEVERAGE DISTRIBUTOR • MUNDRA, KUTCH</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.08]">
+            Chilled Refreshment &amp; <span class="bg-gradient-to-r from-violet-400 via-orange-400 to-lime-400 bg-clip-text text-transparent">Bulk Beverage Supply</span> Across Mundra!
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            Official wholesale &amp; event distributor for <strong class="text-white">Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink</strong> &amp; Packaged Drinking Water. Direct godown supply from <strong class="text-amber-300">Hariom Residency, Old Port Road, Vardhaman Nagar</strong>.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#inquiry" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-gradient-to-r from-orange-500 via-amber-500 to-yellow-400 hover:brightness-110 text-slate-950 font-extrabold text-sm sm:text-base shadow-xl shadow-orange-500/25 transition">
+              <i data-lucide="truck" class="w-5 h-5"></i>
+              <span>Book Bulk / Shop Supply</span>
+            </a>
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-bold text-sm sm:text-base border border-white/15 backdrop-blur-md transition">
+              <i data-lucide="phone-call" class="w-5 h-5 text-emerald-400"></i>
+              <span>View on Justdial</span>
+            </a>
+            <a href="#location" class="inline-flex items-center gap-2 px-5 py-4 rounded-2xl bg-violet-600/25 hover:bg-violet-600/35 text-violet-200 font-bold text-sm sm:text-base border border-violet-500/40 transition">
+              <i data-lucide="map-pin" class="w-5 h-5 text-violet-400"></i>
+              <span>Locate Godown</span>
+            </a>
+          </div>
+
+          <!-- Key Distributor Stats -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10">
+            <div>
+              <div class="font-display text-xl sm:text-2xl font-black text-violet-400">Campa</div>
+              <div class="text-xs text-slate-400 font-medium">Authorized Distributor</div>
+            </div>
+            <div>
+              <div class="font-display text-xl sm:text-2xl font-black text-orange-400">Spinner</div>
+              <div class="text-xs text-slate-400 font-medium">Sports &amp; Energy Range</div>
+            </div>
+            <div>
+              <div class="font-display text-xl sm:text-2xl font-black text-lime-400">Own Fleet</div>
+              <div class="text-xs text-slate-400 font-medium">Red Cargo Tempo Supply</div>
+            </div>
+            <div>
+              <div class="font-display text-xl sm:text-2xl font-black text-cyan-400">8:00 AM</div>
+              <div class="text-xs text-slate-400 font-medium">Morning Dispatch Opens</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero: Interactive 3D-Style Flavor & Bottle Stage -->
+        <div class="lg:col-span-5">
+          <div id="hero-stage-card" class="glow-transition relative glass-card rounded-3xl border border-violet-500/40 p-6 sm:p-7 shadow-2xl shadow-violet-900/40">
+            <!-- Top Label -->
+            <div class="flex items-center justify-between mb-4">
+              <span id="stage-badge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-violet-500/20 text-violet-300 border border-violet-400/30">
+                Reliance Campa Range
+              </span>
+              <span class="text-xs font-bold text-slate-400">Tap Flavor to Preview</span>
+            </div>
+
+            <!-- Central Illustrated Bottle / Can Showcase -->
+            <div class="relative h-64 sm:h-72 rounded-2xl bg-gradient-to-b from-white/5 to-black/40 border border-white/10 flex flex-col items-center justify-center p-4 overflow-hidden">
+              <!-- Radial Spotlight -->
+              <div id="stage-spotlight" class="glow-transition absolute w-48 h-48 rounded-full bg-violet-600/40 blur-2xl"></div>
+
+              <!-- Custom SVG Bottle/Can Illustration -->
+              <div id="stage-graphic" class="relative z-10 animate-bottle flex flex-col items-center">
+                <!-- Populated dynamically by JS flavor switcher -->
+              </div>
+
+              <!-- Flavor Title & Pack Info -->
+              <div class="relative z-10 text-center mt-3">
+                <h2 id="stage-title" class="font-display text-2xl font-black text-white">Campa Cola Classic</h2>
+                <p id="stage-packs" class="text-xs sm:text-sm font-semibold text-violet-300 mt-0.5">200ml • 500ml • 1L • 2L PET &amp; 250ml Cans</p>
+              </div>
+            </div>
+
+            <!-- Interactive Flavor Selector Pills -->
+            <div class="grid grid-cols-4 gap-2 mt-5">
+              <button onclick="selectHeroFlavor('cola')" id="btn-flavor-cola" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-violet-600 text-white border-violet-400 shadow-lg shadow-violet-600/30">
+                Cola
+              </button>
+              <button onclick="selectHeroFlavor('orange')" id="btn-flavor-orange" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
+                Orange
+              </button>
+              <button onclick="selectHeroFlavor('lemon')" id="btn-flavor-lemon" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
+                Lemon
+              </button>
+              <button onclick="selectHeroFlavor('spinner')" id="btn-flavor-spinner" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
+                Spinner
+              </button>
+            </div>
+
+            <!-- Bottom Proprietor & Godown Tag -->
+            <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                <span>Proprietor: <strong class="text-white">Vishal V. Bhatiya</strong></span>
+              </div>
+              <a href="#inquiry" class="font-bold text-amber-400 hover:underline">Get Case Rate →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. BEVERAGE LINEUP & PACK SIZE EXPLORER ==================== -->
+  <section id="lineup" class="py-16 sm:py-24 bg-midnight relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 text-orange-300 border border-orange-500/30 text-xs font-extrabold uppercase tracking-wider">
+            <i data-lucide="flame" class="w-3.5 h-3.5"></i> Wholesale &amp; Event Catalog
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white mt-3">
+            Full Chilled Beverage Lineup
+          </h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base max-w-2xl">
+            Fresh factory-sealed shrink-wrapped cases and crates ready at our Vardhaman Nagar godown. Select any brand below to add it to your bulk rate inquiry.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-1">
+          <button onclick="filterLineup('all', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-violet-600 to-orange-500 text-white shadow-md whitespace-nowrap">
+            All Beverages (6)
+          </button>
+          <button onclick="filterLineup('campa', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
+            Campa Range
+          </button>
+          <button onclick="filterLineup('sports', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
+            Spinner &amp; Energy
+          </button>
+          <button onclick="filterLineup('bulk', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
+            Water &amp; Event Crates
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div id="lineup-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FLEET, WAREHOUSE & WHY CHOOSE KRISHNA AGENCY ==================== -->
+  <section id="fleet" class="py-16 sm:py-24 bg-surface/60 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 text-xs font-extrabold uppercase tracking-wider">
+          <i data-lucide="award" class="w-3.5 h-3.5"></i> Trusted Across Mundra &amp; Kutch
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
+          Why Shops &amp; Event Hosts Choose Krishna Agency
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <!-- Feature 1: Dedicated Red Cargo Tempo Fleet -->
+        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-orange-500/40 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-red-600 to-orange-500 text-white flex items-center justify-center mb-5 shadow-lg shadow-red-600/25 group-hover:scale-105 transition-transform">
+            <i data-lucide="truck" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-extrabold text-white">Dedicated Cargo Delivery Fleet</h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            Our signature red <strong class="text-orange-300">Krishna Agency</strong> commercial cargo tempos ensure fast, reliable crate delivery across Vardhaman Nagar, Old Port Road, Baroi, Khajur Bazar, and Adani Port Road.
+          </p>
+        </div>
+
+        <!-- Feature 2: Direct Authorized Warehouse Stock -->
+        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-violet-500/40 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white flex items-center justify-center mb-5 shadow-lg shadow-violet-600/25 group-hover:scale-105 transition-transform">
+            <i data-lucide="boxes" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-extrabold text-white">Ready Warehouse &amp; Fresh Batches</h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            High-capacity godown stocked with factory-fresh shrink-wrapped cases of <strong class="text-violet-300">Campa Cola, Orange, Lemon &amp; Spinner</strong> with full shelf life and zero stock-outs during peak summer.
+          </p>
+        </div>
+
+        <!-- Feature 3: Kirana, Hotels & Wedding Functions -->
+        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-lime-500/40 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lime-500 to-emerald-600 text-slate-950 flex items-center justify-center mb-5 shadow-lg shadow-lime-500/25 group-hover:scale-105 transition-transform">
+            <i data-lucide="party-popper" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-extrabold text-white">Retailers, Offices &amp; Mega Events</h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            Competitive wholesale case margins for kirana stores, pan parlours, hotels, and corporate canteens—plus custom 200ml party packs for <strong class="text-lime-300">weddings &amp; social functions</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Godown & Storefront Photo Highlights Strip (Representing Justdial Gallery) -->
+      <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl bg-gradient-to-br from-violet-900/60 to-slate-900 p-5 border border-violet-500/25">
+          <div class="text-xs font-extrabold uppercase text-violet-300">Storefront</div>
+          <div class="font-display text-lg font-bold text-white mt-1">Vardhaman Nagar Hub</div>
+          <p class="text-xs text-slate-400 mt-1">Near Post Office, Hariom Residency, Old Port Road, Mundra.</p>
+        </div>
+        <div class="rounded-2xl bg-gradient-to-br from-orange-900/50 to-slate-900 p-5 border border-orange-500/25">
+          <div class="text-xs font-extrabold uppercase text-orange-300">Reliance Campa</div>
+          <div class="font-display text-lg font-bold text-white mt-1">200ml to 2L All Sizes</div>
+          <p class="text-xs text-slate-400 mt-1">Full range of Cola, Orange &amp; Lemon PET bottles &amp; cans.</p>
+        </div>
+        <div class="rounded-2xl bg-gradient-to-br from-cyan-900/50 to-slate-900 p-5 border border-cyan-500/25">
+          <div class="text-xs font-extrabold uppercase text-cyan-300">Spinner Energy</div>
+          <div class="font-display text-lg font-bold text-white mt-1">Bulk Tray Packs</div>
+          <p class="text-xs text-slate-400 mt-1">High-demand sports &amp; electrolyte hydration cans and bottles.</p>
+        </div>
+        <div class="rounded-2xl bg-gradient-to-br from-rose-900/50 to-slate-900 p-5 border border-rose-500/25">
+          <div class="text-xs font-extrabold uppercase text-rose-300">Logistics</div>
+          <div class="font-display text-lg font-bold text-white mt-1">Same-Day Dispatch</div>
+          <p class="text-xs text-slate-400 mt-1">Red cargo tempo delivery across Mundra town &amp; port area.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. INTERACTIVE BULK & SHOP SUPPLY INQUIRY BUILDER (NO CART) ==================== -->
+  <section id="inquiry" class="py-16 sm:py-24 bg-midnight relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(124,58,237,0.16),transparent_55%)] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lime-500/15 text-lime-300 border border-lime-500/30 text-xs font-extrabold uppercase tracking-wider">
+          <i data-lucide="clipboard-list" class="w-3.5 h-3.5"></i> Direct Distributor Deal • No Online Payment
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
+          Quick Bulk &amp; Shop Rate Inquiry
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-2">
+          Select the beverages and approximate case quantity you need. Generate an instant inquiry summary to copy or send directly via Justdial / WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Interactive Selection Form -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 border border-white/10 space-y-6">
+          <!-- Step 1: Select Beverages -->
+          <div>
+            <label class="block text-xs font-extrabold uppercase tracking-wider text-amber-300 mb-3">
+              1. Select Beverage Brands (Tap to Toggle)
+            </label>
+            <div id="brand-checkboxes" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Step 2: Order Type & Quantity -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inquiry-type" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+                2. Buyer Category
+              </label>
+              <select id="inquiry-type" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-orange-400">
+                <option value="Retail Kirana / Cold Drink Shop">Retail Kirana / Cold Drink Shop</option>
+                <option value="Hotel / Restaurant / Canteen">Hotel / Restaurant / Canteen</option>
+                <option value="Wedding / Party / Event Bulk">Wedding / Party / Event Bulk</option>
+                <option value="Corporate / Industrial Office">Corporate / Industrial Office</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="inquiry-qty" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+                3. Estimated Case Quantity
+              </label>
+              <select id="inquiry-qty" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-orange-400">
+                <option value="5 – 10 Cases (Trial / Small Shop)">5 – 10 Cases (Trial / Small Shop)</option>
+                <option value="10 – 25 Cases (Regular Shop Supply)" selected>10 – 25 Cases (Regular Shop Supply)</option>
+                <option value="25 – 50 Cases (Wholesale / Event)">25 – 50 Cases (Wholesale / Event)</option>
+                <option value="50+ Cases (Mega Event / Distributor Rate)">50+ Cases (Mega Event / Distributor Rate)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Step 3: Shop Name & Area -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inquiry-shop" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+                4. Your Shop / Event Name
+              </label>
+              <input id="inquiry-shop" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Jay Ambe Cold Drinks" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-orange-400" />
+            </div>
+
+            <div>
+              <label for="inquiry-area" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+                5. Delivery Area in Mundra
+              </label>
+              <input id="inquiry-area" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Baroi / Old Port Road / Adani Road" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-orange-400" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Generated Inquiry Summary & Direct Actions -->
+        <div class="lg:col-span-5 bg-gradient-to-br from-violet-950/90 via-surface to-orange-950/60 rounded-3xl p-6 sm:p-8 border border-violet-500/30 shadow-2xl space-y-5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-violet-300">Ready-to-Send Inquiry</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300">Direct Deal</span>
+          </div>
+
+          <h3 class="font-display text-xl font-extrabold text-white">Your Wholesale Inquiry Note</h3>
+
+          <!-- Live Message Preview Box -->
+          <div class="bg-midnight/90 rounded-2xl p-4 border border-white/10">
+            <pre id="inquiry-preview-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-200 leading-relaxed"></pre>
+          </div>
+
+          <!-- Copy & Justdial Action Buttons -->
+          <div class="space-y-3">
+            <button onclick="copyInquiryMessage()" id="copy-btn" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:brightness-110 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-orange-500/20 transition">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span id="copy-btn-text">Copy Inquiry Message</span>
+            </button>
+
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Connect on Justdial / WhatsApp</span>
+            </a>
+          </div>
+
+          <p class="text-[11px] text-slate-400 text-center">
+            Visit our godown at <strong class="text-slate-200">Hariom Residency, Old Port Road</strong> or tap Justdial above to speak directly with <strong class="text-slate-200">Vishal V. Bhatiya</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. GOOGLE MAP LOCATION & GODOWN TIMINGS ==================== -->
+  <section id="location" class="py-16 sm:py-24 bg-surface/70 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 text-orange-300 border border-orange-500/30 text-xs font-extrabold uppercase tracking-wider">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Godown &amp; Agency Location
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
+          Visit Krishna Agency in Vardhaman Nagar
+        </h2>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra-370421, Gujarat.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Embedded Google Map -->
+        <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-midnight min-h-[360px]">
+          <iframe
+            title="Krishna Agency Vardhaman Nagar Mundra Google Maps"
+            src="https://maps.google.com/maps?q=Hariom+Residency,+Near+Post+Office,+Old+Port+Road,+Vardhaman+Nagar,+Mundra,+Gujarat+370421&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[360px] lg:min-h-[450px]"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Agency Details Card -->
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 border border-white/10 flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div>
+              <h3 class="font-display text-2xl font-black text-white">KRISHNA AGENCY</h3>
+              <p class="font-gujarati text-sm font-bold text-amber-400 mt-0.5">ક્રિષ્ના એજન્સી — બેવરેજ ડિસ્ટ્રીબ્યુટર</p>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Warehouse &amp; Office Address</div>
+                  <div class="text-slate-300 mt-0.5">Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra - 370421, Kutch, Gujarat</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-violet-500/15 text-violet-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="user-check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Distributor Contact</div>
+                  <div class="text-slate-300 mt-0.5">Vishal V. Bhatiya (<span class="text-violet-300">@vishal.v.bhatiya</span>)</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="font-bold text-white mb-1.5">Dispatch &amp; Godown Hours</div>
+                  <div class="bg-midnight/80 rounded-xl p-3 border border-white/10 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between">
+                      <span class="font-semibold text-slate-300">Monday – Saturday</span>
+                      <span class="font-bold text-emerald-400">8:00 AM – 8:30 PM</span>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-white/10 pt-1.5">
+                      <span class="font-semibold text-slate-300">Sunday</span>
+                      <span class="font-bold text-amber-400">On-Call Event Dispatch</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=Hariom+Residency+Old+Port+Road+Vardhaman+Nagar+Mundra+370421" target="_blank" rel="noopener" class="sm:col-span-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:brightness-110 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">
+              <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
+            </a>
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="sm:col-span-2 py-3 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 font-bold text-sm flex items-center justify-center gap-2 transition">
+              <i data-lucide="external-link" class="w-4 h-4 text-orange-400"></i> Call / Message on Justdial Listing
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FOOTER ==================== -->
+  <footer class="bg-black text-slate-400 pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- Brand Info -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600 to-orange-500 text-white flex items-center justify-center font-display font-black text-lg">K</div>
+            <div>
+              <div class="font-display font-extrabold text-white text-lg">KRISHNA AGENCY</div>
+              <div class="font-gujarati text-xs font-bold text-amber-400">ક્રિષ્ના એજન્સી • મુન્દ્રા</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+            Authorized wholesale &amp; event distributor for Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink &amp; packaged drinking water in Mundra, Kutch, Gujarat.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <div class="font-bold text-white mb-3">Quick Links</div>
+          <div><a href="#home" class="hover:text-orange-400 transition">Home</a></div>
+          <div><a href="#lineup" class="hover:text-orange-400 transition">Beverage Lineup</a></div>
+          <div><a href="#fleet" class="hover:text-orange-400 transition">Fleet &amp; Wholesale</a></div>
+          <div><a href="#inquiry" class="hover:text-orange-400 transition">Bulk Rate Inquiry</a></div>
+          <div><a href="#location" class="hover:text-orange-400 transition">Google Map Location</a></div>
+        </div>
+
+        <!-- Location & Directory -->
+        <div class="md:col-span-4 space-y-2.5 text-sm">
+          <div class="font-bold text-white mb-3">Godown &amp; Directory</div>
+          <p>Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra - 370421, Gujarat</p>
+          <p class="text-slate-300">Opens 8:00 AM • Mon–Sat</p>
+          <div class="pt-2">
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-orange-500 hover:text-slate-950 text-white text-xs font-bold transition">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Official Justdial Listing
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Prominent Areex Cloud Team Credit -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>© 2026 Krishna Agency (ક્રિષ્ના એજન્સી), Mundra. All rights reserved.</div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-violet-500/40 text-slate-200 shadow-md">
+          <i data-lucide="code-2" class="w-4 h-4 text-orange-400"></i>
+          <span>Website Made by <strong class="text-white font-extrabold tracking-wide">Areex Cloud Team</strong></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // ---------- 1. ANIMATED FIZZY CARBONATION BUBBLES ----------
+    function createFizzBubbles() {
+      const container = document.getElementById('bubble-container');
+      if (!container) return;
+      const count = 24;
+      for (let i = 0; i < count; i++) {
+        const bubble = document.createElement('span');
+        bubble.className = 'fizz-bubble';
+        const size = Math.floor(Math.random() * 14) + 5; // 5px to 18px
+        const left = Math.random() * 100;
+        const duration = (Math.random() * 7) + 6; // 6s to 13s
+        const delay = Math.random() * 6;
+        bubble.style.width = `${size}px`;
+        bubble.style.height = `${size}px`;
+        bubble.style.left = `${left}%`;
+        bubble.style.animationDuration = `${duration}s`;
+        bubble.style.animationDelay = `${delay}s`;
+        container.appendChild(bubble);
+      }
+    }
+
+    // ---------- 2. HERO FLAVOR SWITCHER DATA & LOGIC ----------
+    const HERO_FLAVORS = {
+      cola: {
+        badge: 'Reliance Campa Classic',
+        title: 'Campa Cola Classic',
+        packs: '200ml • 500ml • 1L • 2L PET & 250ml Cans',
+        glow1: 'bg-violet-600/35',
+        glow2: 'bg-fuchsia-600/25',
+        spotlight: 'bg-violet-600/50',
+        cardBorder: 'border-violet-500/40 shadow-violet-900/40',
+        btnActive: 'bg-violet-600 text-white border-violet-400 shadow-lg shadow-violet-600/30',
+        bottleFill: '#4c1d95',
+        labelFill: '#7c3aed',
+        capFill: '#f59e0b',
+        labelText: 'CAMPA',
+        subText: 'COLA'
+      },
+      orange: {
+        badge: 'Tangy Citrus Blast',
+        title: 'Campa Orange Fizzy',
+        packs: '200ml Party Pack • 500ml • 1L • 2L Family PET',
+        glow1: 'bg-orange-600/35',
+        glow2: 'bg-amber-500/25',
+        spotlight: 'bg-orange-500/50',
+        cardBorder: 'border-orange-500/40 shadow-orange-900/40',
+        btnActive: 'bg-orange-500 text-slate-950 border-orange-300 shadow-lg shadow-orange-500/30',
+        bottleFill: '#ea580c',
+        labelFill: '#ff6b00',
+        capFill: '#7c3aed',
+        labelText: 'CAMPA',
+        subText: 'ORANGE'
+      },
+      lemon: {
+        badge: 'Crisp Lime Refreshment',
+        title: 'Campa Lemon Zing',
+        packs: '200ml • 500ml • 1L • 2L Chilled Cases',
+        glow1: 'bg-lime-500/30',
+        glow2: 'bg-emerald-500/25',
+        spotlight: 'bg-lime-500/45',
+        cardBorder: 'border-lime-500/40 shadow-lime-900/40',
+        btnActive: 'bg-lime-400 text-slate-950 border-lime-200 shadow-lg shadow-lime-500/30',
+        bottleFill: '#65a30d',
+        labelFill: '#84cc16',
+        capFill: '#ffffff',
+        labelText: 'CAMPA',
+        subText: 'LEMON'
+      },
+      spinner: {
+        badge: 'Electrolyte Sports Drink',
+        title: 'Spinner Sports Hydration',
+        packs: 'Nitro • Lemon • Orange • 250ml & 500ml Cases',
+        glow1: 'bg-cyan-500/35',
+        glow2: 'bg-blue-600/25',
+        spotlight: 'bg-cyan-500/50',
+        cardBorder: 'border-cyan-500/40 shadow-cyan-900/40',
+        btnActive: 'bg-cyan-400 text-slate-950 border-cyan-200 shadow-lg shadow-cyan-500/30',
+        bottleFill: '#0e7490',
+        labelFill: '#06b6d4',
+        capFill: '#f97316',
+        labelText: 'SPINNER',
+        subText: 'SPORTS'
+      }
+    };
+
+    function renderBottleSVG(f) {
+      return `
+        <svg class="w-28 h-40 drop-shadow-[0_14px_24px_rgba(0,0,0,0.65)]" viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Cap -->
+          <rect x="41" y="6" width="18" height="10" rx="3" fill="${f.capFill}" />
+          <!-- Neck -->
+          <path d="M43 16H57L62 36H38L43 16Z" fill="${f.bottleFill}" opacity="0.9" />
+          <!-- Bottle Body -->
+          <rect x="30" y="35" width="40" height="112" rx="14" fill="${f.bottleFill}" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" />
+          <!-- Gloss Highlight -->
+          <rect x="35" y="42" width="5" height="96" rx="2.5" fill="rgba(255,255,255,0.25)" />
+          <!-- Brand Label Wrap -->
+          <rect x="30" y="64" width="40" height="44" fill="${f.labelFill}" />
+          <text x="50" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="10.5" letter-spacing="0.5">${f.labelText}</text>
+          <text x="50" y="97" text-anchor="middle" fill="#FEF08A" font-family="Outfit, sans-serif" font-weight="800" font-size="8" letter-spacing="1">${f.subText}</text>
+          <!-- Fizz Bubbles inside bottle -->
+          <circle cx="58" cy="50" r="2" fill="rgba(255,255,255,0.5)" />
+          <circle cx="62" cy="122" r="2.5" fill="rgba(255,255,255,0.45)" />
+          <circle cx="46" cy="132" r="1.8" fill="rgba(255,255,255,0.45)" />
+        </svg>
+      `;
+    }
+
+    function selectHeroFlavor(key) {
+      const f = HERO_FLAVORS[key];
+      if (!f) return;
+
+      document.getElementById('stage-badge').textContent = f.badge;
+      document.getElementById('stage-title').textContent = f.title;
+      document.getElementById('stage-packs').textContent = f.packs;
+      document.getElementById('stage-graphic').innerHTML = renderBottleSVG(f);
+
+      document.getElementById('hero-glow-1').className = `glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full ${f.glow1} blur-[120px] pointer-events-none`;
+      document.getElementById('hero-glow-2').className = `glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full ${f.glow2} blur-[130px] pointer-events-none`;
+      document.getElementById('stage-spotlight').className = `glow-transition absolute w-48 h-48 rounded-full ${f.spotlight} blur-2xl`;
+      document.getElementById('hero-stage-card').className = `glow-transition relative glass-card rounded-3xl border ${f.cardBorder} p-6 sm:p-7 shadow-2xl`;
+
+      // Update flavor buttons
+      document.querySelectorAll('.flavor-btn').forEach(btn => {
+        btn.className = 'flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10';
+      });
+      const activeBtn = document.getElementById(`btn-flavor-${key}`);
+      if (activeBtn) {
+        activeBtn.className = `flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center ${f.btnActive}`;
+      }
+    }
+
+    // ---------- 3. BEVERAGE LINEUP CATALOG ----------
+    const BEVERAGE_LINEUP = [
+      {
+        id: 'Campa Cola (200ml / 500ml / 1L / 2L)',
+        name: 'Campa Cola Classic',
+        category: 'campa',
+        tag: 'Best Seller',
+        gradient: 'from-violet-700 via-purple-800 to-slate-900',
+        accentText: 'text-violet-300',
+        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9', '250ml Cans'],
+        desc: 'Iconic bold cola fizz available in every retail & event pack size for shops and functions.'
+      },
+      {
+        id: 'Campa Orange (200ml / 500ml / 1L / 2L)',
+        name: 'Campa Orange Zing',
+        category: 'campa',
+        tag: 'High Demand',
+        gradient: 'from-orange-600 via-amber-700 to-slate-900',
+        accentText: 'text-orange-300',
+        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9'],
+        desc: 'Vibrant, tangy citrus orange sparkle loved across kirana stores, hotels & family gatherings.'
+      },
+      {
+        id: 'Campa Lemon (200ml / 500ml / 1L / 2L)',
+        name: 'Campa Lemon Fizz',
+        category: 'campa',
+        tag: 'Summer Favorite',
+        gradient: 'from-lime-600 via-emerald-800 to-slate-900',
+        accentText: 'text-lime-300',
+        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9'],
+        desc: 'Crisp, clear lime refreshment—ideal mixer and cooling drink for Kutch summers.'
+      },
+      {
+        id: 'Spinner Sports Drink (Nitro / Lemon / Orange)',
+        name: 'Spinner Sports Drink',
+        category: 'sports',
+        tag: 'Energy & Hydration',
+        gradient: 'from-cyan-600 via-sky-800 to-slate-900',
+        accentText: 'text-cyan-300',
+        packs: ['250ml Tray', '500ml Case', 'Nitro & Citrus'],
+        desc: 'Electrolyte-packed hydration drink formulated for active workers, port staff & youth.'
+      },
+      {
+        id: 'Packaged Drinking Water & Club Soda',
+        name: 'Packaged Water & Soda',
+        category: 'bulk',
+        tag: 'Events & Offices',
+        gradient: 'from-blue-600 via-indigo-800 to-slate-900',
+        accentText: 'text-sky-300',
+        packs: ['250ml Event', '500ml Case', '1L Case', '20L Jar'],
+        desc: 'Hygienically sealed drinking water cases and strong club soda for weddings & offices.'
+      },
+      {
+        id: 'Wedding & Event Mixed Beverage Combo',
+        name: 'Wedding & Event Combo Pack',
+        category: 'bulk',
+        tag: 'Custom Mix',
+        gradient: 'from-rose-600 via-violet-800 to-slate-900',
+        accentText: 'text-rose-300',
+        packs: ['200ml Mixed Cases', '2L Banquet Packs', 'Tempo Drop'],
+        desc: 'Assorted Campa Cola, Orange, Lemon & Water cases delivered directly to your venue.'
+      }
+    ];
+
+    let selectedBrands = new Set([
+      'Campa Cola (200ml / 500ml / 1L / 2L)',
+      'Campa Orange (200ml / 500ml / 1L / 2L)',
+      'Spinner Sports Drink (Nitro / Lemon / Orange)'
+    ]);
+
+    function renderLineup(filter = 'all') {
+      const grid = document.getElementById('lineup-grid');
+      if (!grid) return;
+
+      const items = filter === 'all'
+        ? BEVERAGE_LINEUP
+        : BEVERAGE_LINEUP.filter(b => b.category === filter);
+
+      grid.innerHTML = items.map(item => `
+        <div class="glass-card rounded-3xl border border-white/10 hover:border-white/25 transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <!-- Colorful Banner Header -->
+            <div class="bg-gradient-to-br ${item.gradient} p-6 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-black/35 text-white border border-white/15">
+                  ${item.tag}
+                </span>
+                <span class="text-xs font-bold ${item.accentText}">Wholesale Case</span>
+              </div>
+              <h3 class="font-display text-2xl font-black text-white leading-tight">${item.name}</h3>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 space-y-4">
+              <p class="text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+
+              <!-- Pack Size Badges -->
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Available Case Sizes:</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${item.packs.map(p => `<span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-bold text-slate-200">${p}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Action -->
+          <div class="px-6 pb-6">
+            <button onclick="addBrandToInquiry('${item.id}')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-gradient-to-r hover:from-orange-500 hover:to-amber-500 text-white hover:text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 border border-white/10 transition">
+              <i data-lucide="plus-circle" class="w-4 h-4"></i>
+              <span>Select for Bulk Rate Inquiry</span>
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    function filterLineup(category, btnEl) {
+      document.querySelectorAll('.lineup-tab').forEach(btn => {
+        btn.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap';
+      });
+      btnEl.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-violet-600 to-orange-500 text-white shadow-md whitespace-nowrap';
+      renderLineup(category);
+    }
+
+    // ---------- 4. INTERACTIVE BULK INQUIRY BUILDER ----------
+    function renderBrandCheckboxes() {
+      const container = document.getElementById('brand-checkboxes');
+      if (!container) return;
+
+      container.innerHTML = BEVERAGE_LINEUP.map(item => {
+        const isChecked = selectedBrands.has(item.id);
+        return `
+          <button type="button" onclick="toggleBrandSelection('${item.id}')" class="p-3 rounded-xl border text-left text-xs font-bold flex items-center justify-between gap-2 transition ${isChecked ? 'bg-violet-600/25 border-violet-400 text-white' : 'bg-midnight/80 border-white/10 text-slate-400 hover:border-white/25'}">
+            <span class="truncate">${item.name}</span>
+            <span class="w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${isChecked ? 'bg-orange-500 text-slate-950' : 'bg-white/10 text-transparent'}">
+              ✓
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleBrandSelection(brandId) {
+      if (selectedBrands.has(brandId)) {
+        selectedBrands.delete(brandId);
+      } else {
+        selectedBrands.add(brandId);
+      }
+      renderBrandCheckboxes();
+      updateInquiryPreview();
+    }
+
+    function addBrandToInquiry(brandId) {
+      selectedBrands.add(brandId);
+      renderBrandCheckboxes();
+      updateInquiryPreview();
+      document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateInquiryPreview() {
+      const type = document.getElementById('inquiry-type').value;
+      const qty = document.getElementById('inquiry-qty').value;
+      const shop = document.getElementById('inquiry-shop').value.trim() || 'Not specified';
+      const area = document.getElementById('inquiry-area').value.trim() || 'Mundra';
+
+      const brandsList = selectedBrands.size > 0
+        ? Array.from(selectedBrands).map(b => `• ${b}`).join('\n')
+        : '• Please share complete Campa & Spinner wholesale rate list';
+
+      const message = `Hello Krishna Agency (Mundra),
+I want wholesale/bulk beverage rates for:
+
+Buyer Type: ${type}
+Shop / Event: ${shop}
+Delivery Area: ${area}
+Estimated Qty: ${qty}
+
+Required Beverages:
+${brandsList}
+
+Please share best distributor case rates & dispatch timing.`;
+
+      document.getElementById('inquiry-preview-text').textContent = message;
+    }
+
+    function copyInquiryMessage() {
+      const text = document.getElementById('inquiry-preview-text').textContent;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+
+      const btnText = document.getElementById('copy-btn-text');
+      btnText.textContent = 'Copied! Paste on Justdial / WhatsApp';
+      setTimeout(() => {
+        btnText.textContent = 'Copy Inquiry Message';
+      }, 2800);
+    }
+
+    // ---------- 5. LIVE IST STORE HOURS STATUS (OPENS 8:00 AM) ----------
+    function updateLiveStatus() {
+      const now = new Date();
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+      const ist = new Date(utc + (3600000 * 5.5));
+      const day = ist.getDay();
+      const hour = ist.getHours();
+
+      const pill = document.getElementById('live-status-pill');
+      const dot = document.getElementById('live-status-dot');
+      const text = document.getElementById('live-status-text');
+
+      if (day !== 0 && hour >= 8 && hour < 20.5) {
+        text.textContent = 'Open Now • Dispatch Active';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+      } else {
+        text.textContent = 'Opens at 8:00 AM';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // ---------- 6. INITIALIZATION ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      createFizzBubbles();
+      selectHeroFlavor('cola');
+      renderLineup('all');
+      renderBrandCheckboxes();
+      updateInquiryPreview();
+      updateLiveStatus();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
