@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krishna Agency (ક્રિષ્ના એજન્સી) | Authorized Beverage &amp; Campa Cola Distributor in Mundra</title>
-  <meta name="description" content="Krishna Agency (ક્રિષ્ના એજન્સી) — Authorized Beverage Distributor in Vardhaman Nagar, Old Port Road, Mundra-370421, Gujarat. Wholesale & event supply of Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink & Packaged Water. Website made by Areex Cloud Team." />
+  <title>Krishna Agency (ક્રિષ્ના એજન્સી) | Packaged Drinking Water Bottle Wholesaler in Mundra</title>
+  <meta name="description" content="Krishna Agency (ક્રિષ્ના એજન્સી) — Mundra's Premier Packaged Drinking Water Bottle Wholesaler & Bulk Distributor at Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra-370421, Gujarat. 200ml, 250ml, 500ml, 1L, 2L PET bottles & 20L water jars. Website made by Areex Cloud Team." />
 
   <!-- Google Fonts: Outfit, Plus Jakarta Sans & Noto Sans Gujarati -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,14 +23,11 @@
             gujarati: ['"Noto Sans Gujarati"', 'sans-serif'],
           },
           colors: {
-            midnight: '#0B0F19',
-            surface: '#131A2B',
-            campa: {
-              purple: '#7C3AED',
-              orange: '#FF6B00',
-              lime: '#84CC16',
-              cyan: '#06B6D4',
-            }
+            ocean: '#041322',
+            deep: '#081E34',
+            aqua: '#00D2FF',
+            cobalt: '#0066FF',
+            glacier: '#E0F7FF',
           }
         }
       }
@@ -41,35 +38,35 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    /* Custom Scrollbar */
+    /* Custom Oceanic Scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #0B0F19;
+      background: #041322;
     }
     ::-webkit-scrollbar-thumb {
-      background: #334155;
+      background: #164E63;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #7C3AED;
+      background: #00D2FF;
     }
 
     /* Glassmorphism Navbar & Cards */
     .glass-nav {
-      background: rgba(11, 15, 25, 0.82);
+      background: rgba(4, 19, 34, 0.85);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
     }
     .glass-card {
-      background: rgba(19, 26, 43, 0.72);
+      background: rgba(8, 30, 52, 0.74);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
     }
 
-    /* Animated Rising Carbonation Bubbles */
+    /* Animated Rising Pure Water Bubbles */
     .bubble-container {
       position: absolute;
       inset: 0;
@@ -77,15 +74,15 @@
       pointer-events: none;
       z-index: 0;
     }
-    .fizz-bubble {
+    .water-bubble {
       position: absolute;
       bottom: -40px;
       border-radius: 9999px;
-      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.08));
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      animation: riseFizz linear infinite;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.7), rgba(0, 210, 255, 0.14));
+      border: 1px solid rgba(186, 230, 253, 0.35);
+      animation: riseWater linear infinite;
     }
-    @keyframes riseFizz {
+    @keyframes riseWater {
       0% {
         transform: translateY(0) translateX(0) scale(0.85);
         opacity: 0;
@@ -105,10 +102,10 @@
       }
     }
 
-    /* Floating Can / Bottle Animation */
+    /* Floating Water Bottle Animation */
     @keyframes floatBottle {
-      0%, 100% { transform: translateY(0px) rotate(-2deg); }
-      50% { transform: translateY(-10px) rotate(2deg); }
+      0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
     }
     .animate-bottle {
       animation: floatBottle 4.5s ease-in-out infinite;
@@ -120,18 +117,18 @@
     }
   </style>
 </head>
-<body class="bg-midnight text-slate-100 font-sans antialiased selection:bg-violet-600 selection:text-white overflow-x-hidden">
+<body class="bg-ocean text-slate-100 font-sans antialiased selection:bg-aqua selection:text-ocean overflow-x-hidden">
 
   <!-- ==================== 1. TOP ANNOUNCEMENT & LIVE STATUS BAR ==================== -->
-  <div class="bg-gradient-to-r from-violet-950 via-slate-900 to-orange-950 text-xs sm:text-sm py-2.5 px-4 border-b border-white/10">
+  <div class="bg-gradient-to-r from-sky-950 via-ocean to-cyan-950 text-xs sm:text-sm py-2.5 px-4 border-b border-cyan-500/20">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2 flex-wrap">
-        <span class="inline-flex items-center gap-1.5 font-bold text-amber-300">
-          <i data-lucide="zap" class="w-4 h-4 text-orange-400"></i>
-          Authorized Beverage &amp; Campa Cola Distributor
+        <span class="inline-flex items-center gap-1.5 font-bold text-aqua">
+          <i data-lucide="droplets" class="w-4 h-4 text-aqua"></i>
+          100% Packaged Drinking Water Wholesaler • Mundra
         </span>
         <span class="hidden md:inline text-slate-600">•</span>
-        <span class="hidden md:inline text-slate-300">Hariom Residency, Old Port Road, Mundra-370421</span>
+        <span class="hidden md:inline text-sky-100/80">Hariom Residency, Near Post Office, Old Port Road, Mundra-370421</span>
       </div>
 
       <div class="flex items-center gap-3 ml-auto">
@@ -140,57 +137,55 @@
           <span id="live-status-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           <span id="live-status-text">Checking Hours...</span>
         </span>
-        <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-orange-300 hover:text-white transition">
+        <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-aqua hover:text-white transition">
           <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-          <span>Justdial Profile</span>
+          <span>Justdial Listing</span>
         </a>
       </div>
     </div>
   </div>
 
   <!-- ==================== 2. STICKY GLASS NAVBAR ==================== -->
-  <header class="sticky top-0 z-40 glass-nav border-b border-white/10">
+  <header class="sticky top-0 z-40 glass-nav border-b border-cyan-500/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-3.5 gap-4">
         <!-- Brand Logo -->
         <a href="#home" class="flex items-center gap-3 group shrink-0">
-          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-600 via-orange-500 to-amber-500 flex items-center justify-center shadow-lg shadow-violet-600/30 group-hover:scale-105 transition-transform">
-            <!-- Custom Fizzy Bottle + Crown SVG -->
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-aqua via-sky-500 to-cobalt flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-105 transition-transform">
+            <!-- Custom Crystal Water Droplet & Bottle SVG -->
             <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3V2z" fill="rgba(255,255,255,0.2)"/>
-              <path d="M9 12h6" />
-              <circle cx="11" cy="16" r="0.8" fill="currentColor" />
-              <circle cx="13.5" cy="14.5" r="0.8" fill="currentColor" />
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" fill="rgba(255,255,255,0.25)"/>
+              <path d="M9.5 14.5a3.5 3.5 0 0 0 3.5 3.5" />
             </svg>
           </div>
           <div class="leading-tight">
-            <div class="font-display font-extrabold text-lg sm:text-xl text-white tracking-tight group-hover:text-orange-400 transition">
+            <div class="font-display font-extrabold text-lg sm:text-xl text-white tracking-tight group-hover:text-aqua transition">
               KRISHNA AGENCY
             </div>
-            <div class="font-gujarati text-xs font-bold text-amber-400">
-              ક્રિષ્ના એજન્સી • મુન્દ્રા
+            <div class="font-gujarati text-xs font-bold text-aqua">
+              ક્રિષ્ના એજન્સી • વોટર બોટલ હોલસેલર
             </div>
           </div>
         </a>
 
         <!-- Desktop Nav Links -->
-        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-sky-100/80">
           <a href="#home" class="hover:text-white transition">Home</a>
-          <a href="#lineup" class="hover:text-white transition">Beverage Lineup</a>
-          <a href="#fleet" class="hover:text-white transition">Fleet &amp; Wholesale</a>
+          <a href="#lineup" class="hover:text-white transition">Water Bottle Sizes</a>
+          <a href="#fleet" class="hover:text-white transition">Supply &amp; Fleet</a>
           <a href="#inquiry" class="hover:text-white transition">Bulk Rate Inquiry</a>
           <a href="#location" class="hover:text-white transition">Godown Location</a>
         </nav>
 
         <!-- Right CTA Buttons -->
         <div class="flex items-center gap-2.5">
-          <a href="#inquiry" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 text-sm font-extrabold shadow-lg shadow-orange-500/25 transition">
-            <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Bulk / Shop Rate</span>
+          <a href="#inquiry" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-aqua to-sky-400 hover:brightness-110 text-ocean text-sm font-extrabold shadow-lg shadow-cyan-500/25 transition">
+            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+            <span>Wholesale Case Rate</span>
           </a>
 
-          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 text-sm font-bold transition">
-            <i data-lucide="phone-call" class="w-4 h-4 text-emerald-400"></i>
+          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-cyan-400/20 text-sm font-bold transition">
+            <i data-lucide="phone-call" class="w-4 h-4 text-aqua"></i>
             <span>Call via Justdial</span>
           </a>
 
@@ -203,174 +198,184 @@
     </div>
 
     <!-- Mobile Nav Drawer -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-t border-white/10 px-4 pt-2 pb-5 shadow-2xl">
-      <div class="flex flex-col space-y-1 text-sm font-semibold text-slate-200">
+    <div id="mobile-menu" class="hidden lg:hidden bg-deep border-t border-cyan-500/20 px-4 pt-2 pb-5 shadow-2xl">
+      <div class="flex flex-col space-y-1 text-sm font-semibold text-sky-100">
         <a href="#home" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Home</a>
-        <a href="#lineup" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Beverage Lineup</a>
-        <a href="#fleet" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Fleet &amp; Wholesale</a>
+        <a href="#lineup" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Water Bottle Sizes</a>
+        <a href="#fleet" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Supply &amp; Fleet</a>
         <a href="#inquiry" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Bulk Rate Inquiry</a>
         <a href="#location" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10">Godown Location</a>
         <div class="pt-2 flex gap-2">
-          <a href="#inquiry" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 text-slate-950 font-extrabold">Get Bulk Rates</a>
-          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-violet-600 text-white font-bold">Justdial Call</a>
+          <a href="#inquiry" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-gradient-to-r from-aqua to-sky-400 text-ocean font-extrabold">Get Bulk Rates</a>
+          <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-cobalt text-white font-bold">Justdial Call</a>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- ==================== 3. HERO SECTION WITH FIZZY BUBBLES & FLAVOR SWITCHER ==================== -->
-  <section id="home" class="relative overflow-hidden pt-12 pb-20 sm:pt-16 sm:pb-28 border-b border-white/10">
-    <!-- Animated Carbonation Bubbles -->
+  <!-- ==================== 3. HERO SECTION WITH CRYSTAL WATER BUBBLES & PACK SWITCHER ==================== -->
+  <section id="home" class="relative overflow-hidden pt-12 pb-20 sm:pt-16 sm:pb-28 border-b border-cyan-500/15">
+    <!-- Animated Pure Water Bubbles -->
     <div id="bubble-container" class="bubble-container"></div>
 
-    <!-- Dynamic Ambient Glow Orbs -->
-    <div id="hero-glow-1" class="glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full bg-violet-600/30 blur-[120px] pointer-events-none"></div>
-    <div id="hero-glow-2" class="glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-orange-500/25 blur-[130px] pointer-events-none"></div>
+    <!-- Dynamic Oceanic Glow Orbs -->
+    <div id="hero-glow-1" class="glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full bg-aqua/25 blur-[120px] pointer-events-none"></div>
+    <div id="hero-glow-2" class="glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-cobalt/30 blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
 
         <!-- Left Hero Content -->
         <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs sm:text-sm font-bold text-amber-300">
-            <span class="w-2 h-2 rounded-full bg-orange-400 animate-ping"></span>
-            <span>AUTHORIZED BEVERAGE DISTRIBUTOR • MUNDRA, KUTCH</span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 backdrop-blur-md text-xs sm:text-sm font-bold text-aqua">
+            <span class="w-2 h-2 rounded-full bg-aqua animate-ping"></span>
+            <span>PURE HYDRATION • WHOLESALE WATER BOTTLE SUPPLIER</span>
           </div>
 
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.08]">
-            Chilled Refreshment &amp; <span class="bg-gradient-to-r from-violet-400 via-orange-400 to-lime-400 bg-clip-text text-transparent">Bulk Beverage Supply</span> Across Mundra!
+            Mundra's Premier <span class="bg-gradient-to-r from-aqua via-sky-300 to-blue-400 bg-clip-text text-transparent">Packaged Drinking Water</span> Wholesaler
           </h1>
 
-          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-            Official wholesale &amp; event distributor for <strong class="text-white">Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink</strong> &amp; Packaged Drinking Water. Direct godown supply from <strong class="text-amber-300">Hariom Residency, Old Port Road, Vardhaman Nagar</strong>.
+          <p class="text-base sm:text-lg text-sky-100/80 leading-relaxed max-w-2xl">
+            Exclusive wholesale &amp; bulk supply of <strong class="text-white">ISI &amp; FSSAI Certified RO+UV+Ozonized Packaged Drinking Water Bottles</strong> in all sizes—<strong class="text-aqua">200ml, 250ml, 500ml, 1L, 2L PET Cases &amp; 20L Bulk Water Jars</strong>. Direct dispatch from <strong class="text-white">Vardhaman Nagar, Old Port Road, Mundra</strong>.
           </p>
 
           <!-- Action Buttons -->
           <div class="flex flex-wrap items-center gap-3.5 pt-1">
-            <a href="#inquiry" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-gradient-to-r from-orange-500 via-amber-500 to-yellow-400 hover:brightness-110 text-slate-950 font-extrabold text-sm sm:text-base shadow-xl shadow-orange-500/25 transition">
+            <a href="#inquiry" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-gradient-to-r from-aqua via-sky-400 to-blue-400 hover:brightness-110 text-ocean font-extrabold text-sm sm:text-base shadow-xl shadow-cyan-500/25 transition">
               <i data-lucide="truck" class="w-5 h-5"></i>
-              <span>Book Bulk / Shop Supply</span>
+              <span>Request Wholesale Case Rate</span>
             </a>
-            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-bold text-sm sm:text-base border border-white/15 backdrop-blur-md transition">
-              <i data-lucide="phone-call" class="w-5 h-5 text-emerald-400"></i>
-              <span>View on Justdial</span>
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-bold text-sm sm:text-base border border-cyan-400/25 backdrop-blur-md transition">
+              <i data-lucide="phone-call" class="w-5 h-5 text-aqua"></i>
+              <span>Connect on Justdial</span>
             </a>
-            <a href="#location" class="inline-flex items-center gap-2 px-5 py-4 rounded-2xl bg-violet-600/25 hover:bg-violet-600/35 text-violet-200 font-bold text-sm sm:text-base border border-violet-500/40 transition">
-              <i data-lucide="map-pin" class="w-5 h-5 text-violet-400"></i>
-              <span>Locate Godown</span>
+            <a href="#location" class="inline-flex items-center gap-2 px-5 py-4 rounded-2xl bg-cobalt/25 hover:bg-cobalt/35 text-sky-200 font-bold text-sm sm:text-base border border-blue-400/35 transition">
+              <i data-lucide="map-pin" class="w-5 h-5 text-aqua"></i>
+              <span>Godown Map</span>
             </a>
           </div>
 
           <!-- Key Distributor Stats -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-cyan-500/15">
             <div>
-              <div class="font-display text-xl sm:text-2xl font-black text-violet-400">Campa</div>
-              <div class="text-xs text-slate-400 font-medium">Authorized Distributor</div>
+              <div class="font-display text-xl sm:text-2xl font-black text-aqua">100% Pure</div>
+              <div class="text-xs text-sky-200/70 font-medium">ISI &amp; FSSAI Certified</div>
             </div>
             <div>
-              <div class="font-display text-xl sm:text-2xl font-black text-orange-400">Spinner</div>
-              <div class="text-xs text-slate-400 font-medium">Sports &amp; Energy Range</div>
+              <div class="font-display text-xl sm:text-2xl font-black text-sky-300">200ml–20L</div>
+              <div class="text-xs text-sky-200/70 font-medium">All Bottle &amp; Jar Sizes</div>
             </div>
             <div>
-              <div class="font-display text-xl sm:text-2xl font-black text-lime-400">Own Fleet</div>
-              <div class="text-xs text-slate-400 font-medium">Red Cargo Tempo Supply</div>
+              <div class="font-display text-xl sm:text-2xl font-black text-emerald-400">Own Fleet</div>
+              <div class="text-xs text-sky-200/70 font-medium">Red Cargo Tempo Supply</div>
             </div>
             <div>
-              <div class="font-display text-xl sm:text-2xl font-black text-cyan-400">8:00 AM</div>
-              <div class="text-xs text-slate-400 font-medium">Morning Dispatch Opens</div>
+              <div class="font-display text-xl sm:text-2xl font-black text-blue-300">8:00 AM</div>
+              <div class="text-xs text-sky-200/70 font-medium">Daily Morning Dispatch</div>
             </div>
           </div>
         </div>
 
-        <!-- Right Hero: Interactive 3D-Style Flavor & Bottle Stage -->
+        <!-- Right Hero: Interactive Water Bottle Pack-Size Stage -->
         <div class="lg:col-span-5">
-          <div id="hero-stage-card" class="glow-transition relative glass-card rounded-3xl border border-violet-500/40 p-6 sm:p-7 shadow-2xl shadow-violet-900/40">
+          <div id="hero-stage-card" class="glow-transition relative glass-card rounded-3xl border border-cyan-400/35 p-6 sm:p-7 shadow-2xl shadow-cyan-950/60">
             <!-- Top Label -->
             <div class="flex items-center justify-between mb-4">
-              <span id="stage-badge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-violet-500/20 text-violet-300 border border-violet-400/30">
-                Reliance Campa Range
+              <span id="stage-badge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-cyan-500/20 text-aqua border border-cyan-400/30">
+                Most Popular Wholesale Case
               </span>
-              <span class="text-xs font-bold text-slate-400">Tap Flavor to Preview</span>
+              <span class="text-xs font-bold text-sky-200/70">Tap Size to Preview</span>
             </div>
 
-            <!-- Central Illustrated Bottle / Can Showcase -->
-            <div class="relative h-64 sm:h-72 rounded-2xl bg-gradient-to-b from-white/5 to-black/40 border border-white/10 flex flex-col items-center justify-center p-4 overflow-hidden">
+            <!-- Central Illustrated Water Bottle / Jar Showcase -->
+            <div class="relative h-64 sm:h-72 rounded-2xl bg-gradient-to-b from-sky-400/10 to-ocean/80 border border-cyan-400/20 flex flex-col items-center justify-center p-4 overflow-hidden">
               <!-- Radial Spotlight -->
-              <div id="stage-spotlight" class="glow-transition absolute w-48 h-48 rounded-full bg-violet-600/40 blur-2xl"></div>
+              <div id="stage-spotlight" class="glow-transition absolute w-48 h-48 rounded-full bg-aqua/35 blur-2xl"></div>
 
-              <!-- Custom SVG Bottle/Can Illustration -->
+              <!-- Custom SVG Water Bottle / Jar Illustration -->
               <div id="stage-graphic" class="relative z-10 animate-bottle flex flex-col items-center">
-                <!-- Populated dynamically by JS flavor switcher -->
+                <!-- Populated dynamically by JS pack switcher -->
               </div>
 
-              <!-- Flavor Title & Pack Info -->
+              <!-- Bottle Title & Case Config -->
               <div class="relative z-10 text-center mt-3">
-                <h2 id="stage-title" class="font-display text-2xl font-black text-white">Campa Cola Classic</h2>
-                <p id="stage-packs" class="text-xs sm:text-sm font-semibold text-violet-300 mt-0.5">200ml • 500ml • 1L • 2L PET &amp; 250ml Cans</p>
+                <h2 id="stage-title" class="font-display text-2xl font-black text-white">1 Litre Standard Water Bottle</h2>
+                <p id="stage-packs" class="text-xs sm:text-sm font-semibold text-aqua mt-0.5">12 Bottles / Shrink-Wrapped Case • Hotels &amp; Retail</p>
               </div>
             </div>
 
-            <!-- Interactive Flavor Selector Pills -->
-            <div class="grid grid-cols-4 gap-2 mt-5">
-              <button onclick="selectHeroFlavor('cola')" id="btn-flavor-cola" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-violet-600 text-white border-violet-400 shadow-lg shadow-violet-600/30">
-                Cola
+            <!-- Interactive Pack-Size Selector Pills -->
+            <div class="grid grid-cols-5 gap-1.5 mt-5">
+              <button onclick="selectHeroPack('mini')" id="btn-pack-mini" class="pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-white/5 text-sky-200 border-white/10 hover:bg-white/10">
+                200ml
               </button>
-              <button onclick="selectHeroFlavor('orange')" id="btn-flavor-orange" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
-                Orange
+              <button onclick="selectHeroPack('handy')" id="btn-pack-handy" class="pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-white/5 text-sky-200 border-white/10 hover:bg-white/10">
+                500ml
               </button>
-              <button onclick="selectHeroFlavor('lemon')" id="btn-flavor-lemon" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
-                Lemon
+              <button onclick="selectHeroPack('standard')" id="btn-pack-standard" class="pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30">
+                1 Litre
               </button>
-              <button onclick="selectHeroFlavor('spinner')" id="btn-flavor-spinner" class="flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10">
-                Spinner
+              <button onclick="selectHeroPack('family')" id="btn-pack-family" class="pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-white/5 text-sky-200 border-white/10 hover:bg-white/10">
+                2 Litre
+              </button>
+              <button onclick="selectHeroPack('jar')" id="btn-pack-jar" class="pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-white/5 text-sky-200 border-white/10 hover:bg-white/10">
+                20L Jar
               </button>
             </div>
 
             <!-- Bottom Proprietor & Godown Tag -->
-            <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+            <div class="mt-5 pt-4 border-t border-cyan-500/15 flex items-center justify-between text-xs text-sky-100/80">
               <div class="flex items-center gap-2">
                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
                 <span>Proprietor: <strong class="text-white">Vishal V. Bhatiya</strong></span>
               </div>
-              <a href="#inquiry" class="font-bold text-amber-400 hover:underline">Get Case Rate →</a>
+              <a href="#inquiry" class="font-bold text-aqua hover:underline">Get Case Quote →</a>
             </div>
           </div>
         </div>
 
       </div>
     </div>
+
+    <!-- Subtle SVG Liquid Wave Divider at Bottom of Hero -->
+    <div class="absolute bottom-0 left-0 right-0 overflow-hidden leading-none pointer-events-none">
+      <svg class="relative block w-full h-8 sm:h-12 text-deep" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="currentColor"></path>
+      </svg>
+    </div>
   </section>
 
-  <!-- ==================== 4. BEVERAGE LINEUP & PACK SIZE EXPLORER ==================== -->
-  <section id="lineup" class="py-16 sm:py-24 bg-midnight relative">
+  <!-- ==================== 4. WHOLESALE WATER BOTTLE LINEUP & CASE PACKS ==================== -->
+  <section id="lineup" class="py-16 sm:py-24 bg-deep relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Section Header -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
         <div>
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 text-orange-300 border border-orange-500/30 text-xs font-extrabold uppercase tracking-wider">
-            <i data-lucide="flame" class="w-3.5 h-3.5"></i> Wholesale &amp; Event Catalog
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 text-aqua border border-cyan-400/30 text-xs font-extrabold uppercase tracking-wider">
+            <i data-lucide="droplet" class="w-3.5 h-3.5"></i> ISI &amp; FSSAI Certified Drinking Water
           </span>
           <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white mt-3">
-            Full Chilled Beverage Lineup
+            Packaged Water Wholesale Lineup
           </h2>
-          <p class="text-slate-400 mt-2 text-sm sm:text-base max-w-2xl">
-            Fresh factory-sealed shrink-wrapped cases and crates ready at our Vardhaman Nagar godown. Select any brand below to add it to your bulk rate inquiry.
+          <p class="text-sky-100/75 mt-2 text-sm sm:text-base max-w-2xl">
+            Every bottle is multi-stage RO + UV + Ozonized purified, tamper-evident sealed, and packed in heavy-duty shrink-wrapped cases for shops, hotels, offices, and weddings.
           </p>
         </div>
 
         <!-- Category Filter Tabs -->
         <div class="flex items-center gap-2 overflow-x-auto pb-1">
-          <button onclick="filterLineup('all', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-violet-600 to-orange-500 text-white shadow-md whitespace-nowrap">
-            All Beverages (6)
+          <button onclick="filterLineup('all', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-aqua to-cobalt text-white shadow-md whitespace-nowrap">
+            All Water Packs (6)
           </button>
-          <button onclick="filterLineup('campa', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
-            Campa Range
+          <button onclick="filterLineup('retail', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ocean text-sky-200 hover:bg-white/10 border border-cyan-500/20 whitespace-nowrap">
+            Retail PET Cases
           </button>
-          <button onclick="filterLineup('sports', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
-            Spinner &amp; Energy
+          <button onclick="filterLineup('events', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ocean text-sky-200 hover:bg-white/10 border border-cyan-500/20 whitespace-nowrap">
+            Wedding &amp; Event Packs
           </button>
-          <button onclick="filterLineup('bulk', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap">
-            Water &amp; Event Crates
+          <button onclick="filterLineup('bulk', this)" class="lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ocean text-sky-200 hover:bg-white/10 border border-cyan-500/20 whitespace-nowrap">
+            5L &amp; 20L Bulk Cans
           </button>
         </div>
       </div>
@@ -382,183 +387,183 @@
     </div>
   </section>
 
-  <!-- ==================== 5. FLEET, WAREHOUSE & WHY CHOOSE KRISHNA AGENCY ==================== -->
-  <section id="fleet" class="py-16 sm:py-24 bg-surface/60 border-y border-white/10">
+  <!-- ==================== 5. FLEET, WAREHOUSE & SUPPLY SECTORS ==================== -->
+  <section id="fleet" class="py-16 sm:py-24 bg-ocean border-y border-cyan-500/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 text-xs font-extrabold uppercase tracking-wider">
-          <i data-lucide="award" class="w-3.5 h-3.5"></i> Trusted Across Mundra &amp; Kutch
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-extrabold uppercase tracking-wider">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Trusted Water Supply Across Mundra &amp; Kutch
         </span>
         <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
-          Why Shops &amp; Event Hosts Choose Krishna Agency
+          Why Businesses &amp; Event Hosts Choose Krishna Agency
         </h2>
       </div>
 
       <div class="grid md:grid-cols-3 gap-7">
         <!-- Feature 1: Dedicated Red Cargo Tempo Fleet -->
-        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-orange-500/40 transition group">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-red-600 to-orange-500 text-white flex items-center justify-center mb-5 shadow-lg shadow-red-600/25 group-hover:scale-105 transition-transform">
+        <div class="glass-card rounded-3xl p-7 border border-cyan-500/20 hover:border-aqua/50 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-aqua to-cobalt text-white flex items-center justify-center mb-5 shadow-lg shadow-cyan-500/25 group-hover:scale-105 transition-transform">
             <i data-lucide="truck" class="w-7 h-7"></i>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-white">Dedicated Cargo Delivery Fleet</h3>
-          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
-            Our signature red <strong class="text-orange-300">Krishna Agency</strong> commercial cargo tempos ensure fast, reliable crate delivery across Vardhaman Nagar, Old Port Road, Baroi, Khajur Bazar, and Adani Port Road.
+          <h3 class="font-display text-xl font-extrabold text-white">Dedicated Tempo Delivery Fleet</h3>
+          <p class="text-sm text-sky-100/80 mt-2.5 leading-relaxed">
+            Our own <strong class="text-aqua">Krishna Agency</strong> cargo tempos deliver bulk water cases and 20L jars on schedule across Vardhaman Nagar, Old Port Road, Baroi, Khajur Bazar, and Mundra Port / SEZ offices.
           </p>
         </div>
 
-        <!-- Feature 2: Direct Authorized Warehouse Stock -->
-        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-violet-500/40 transition group">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white flex items-center justify-center mb-5 shadow-lg shadow-violet-600/25 group-hover:scale-105 transition-transform">
-            <i data-lucide="boxes" class="w-7 h-7"></i>
+        <!-- Feature 2: 100% Pure RO+UV+Ozonized Quality -->
+        <div class="glass-card rounded-3xl p-7 border border-cyan-500/20 hover:border-aqua/50 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-white flex items-center justify-center mb-5 shadow-lg shadow-sky-500/25 group-hover:scale-105 transition-transform">
+            <i data-lucide="sparkles" class="w-7 h-7"></i>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-white">Ready Warehouse &amp; Fresh Batches</h3>
-          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
-            High-capacity godown stocked with factory-fresh shrink-wrapped cases of <strong class="text-violet-300">Campa Cola, Orange, Lemon &amp; Spinner</strong> with full shelf life and zero stock-outs during peak summer.
+          <h3 class="font-display text-xl font-extrabold text-white">ISI &amp; FSSAI Certified Purity</h3>
+          <p class="text-sm text-sky-100/80 mt-2.5 leading-relaxed">
+            Every batch stored at our <strong class="text-sky-300">Hariom Residency godown</strong> is hygienically sealed, UV-treated, mineral-balanced, and kept clean away from direct sunlight.
           </p>
         </div>
 
-        <!-- Feature 3: Kirana, Hotels & Wedding Functions -->
-        <div class="glass-card rounded-3xl p-7 border border-white/10 hover:border-lime-500/40 transition group">
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lime-500 to-emerald-600 text-slate-950 flex items-center justify-center mb-5 shadow-lg shadow-lime-500/25 group-hover:scale-105 transition-transform">
-            <i data-lucide="party-popper" class="w-7 h-7"></i>
+        <!-- Feature 3: Kirana, Hotels, Corporate & Weddings -->
+        <div class="glass-card rounded-3xl p-7 border border-cyan-500/20 hover:border-aqua/50 transition group">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 text-ocean flex items-center justify-center mb-5 shadow-lg shadow-emerald-500/25 group-hover:scale-105 transition-transform">
+            <i data-lucide="building-2" class="w-7 h-7"></i>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-white">Retailers, Offices &amp; Mega Events</h3>
-          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
-            Competitive wholesale case margins for kirana stores, pan parlours, hotels, and corporate canteens—plus custom 200ml party packs for <strong class="text-lime-300">weddings &amp; social functions</strong>.
+          <h3 class="font-display text-xl font-extrabold text-white">Shops, Port Offices &amp; Weddings</h3>
+          <p class="text-sm text-sky-100/80 mt-2.5 leading-relaxed">
+            Direct wholesale case pricing for kirana stores, hotels, restaurants, shipping &amp; logistics offices, plus <strong class="text-emerald-300">200ml / 250ml mini water bottles</strong> for weddings &amp; community functions.
           </p>
         </div>
       </div>
 
-      <!-- Godown & Storefront Photo Highlights Strip (Representing Justdial Gallery) -->
+      <!-- Godown & Supply Sectors Strip -->
       <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="rounded-2xl bg-gradient-to-br from-violet-900/60 to-slate-900 p-5 border border-violet-500/25">
-          <div class="text-xs font-extrabold uppercase text-violet-300">Storefront</div>
-          <div class="font-display text-lg font-bold text-white mt-1">Vardhaman Nagar Hub</div>
-          <p class="text-xs text-slate-400 mt-1">Near Post Office, Hariom Residency, Old Port Road, Mundra.</p>
+        <div class="rounded-2xl bg-gradient-to-br from-sky-950 to-deep p-5 border border-cyan-500/20">
+          <div class="text-xs font-extrabold uppercase text-aqua">Retail &amp; Kirana</div>
+          <div class="font-display text-lg font-bold text-white mt-1">500ml, 1L &amp; 2L Cases</div>
+          <p class="text-xs text-sky-200/70 mt-1">High-margin wholesale cases for shops, bakeries &amp; highway stalls.</p>
         </div>
-        <div class="rounded-2xl bg-gradient-to-br from-orange-900/50 to-slate-900 p-5 border border-orange-500/25">
-          <div class="text-xs font-extrabold uppercase text-orange-300">Reliance Campa</div>
-          <div class="font-display text-lg font-bold text-white mt-1">200ml to 2L All Sizes</div>
-          <p class="text-xs text-slate-400 mt-1">Full range of Cola, Orange &amp; Lemon PET bottles &amp; cans.</p>
+        <div class="rounded-2xl bg-gradient-to-br from-blue-950 to-deep p-5 border border-blue-500/20">
+          <div class="text-xs font-extrabold uppercase text-sky-300">Weddings &amp; Events</div>
+          <div class="font-display text-lg font-bold text-white mt-1">200ml &amp; 250ml Mini</div>
+          <p class="text-xs text-sky-200/70 mt-1">Zero-wastage pocket water bottles for marriage halls &amp; gatherings.</p>
         </div>
-        <div class="rounded-2xl bg-gradient-to-br from-cyan-900/50 to-slate-900 p-5 border border-cyan-500/25">
-          <div class="text-xs font-extrabold uppercase text-cyan-300">Spinner Energy</div>
-          <div class="font-display text-lg font-bold text-white mt-1">Bulk Tray Packs</div>
-          <p class="text-xs text-slate-400 mt-1">High-demand sports &amp; electrolyte hydration cans and bottles.</p>
+        <div class="rounded-2xl bg-gradient-to-br from-cyan-950 to-deep p-5 border border-cyan-500/20">
+          <div class="text-xs font-extrabold uppercase text-cyan-300">Offices &amp; Port</div>
+          <div class="font-display text-lg font-bold text-white mt-1">20L Dispenser Jars</div>
+          <p class="text-xs text-sky-200/70 mt-1">Regular jar supply for Mundra Port offices, banks &amp; warehouses.</p>
         </div>
-        <div class="rounded-2xl bg-gradient-to-br from-rose-900/50 to-slate-900 p-5 border border-rose-500/25">
-          <div class="text-xs font-extrabold uppercase text-rose-300">Logistics</div>
-          <div class="font-display text-lg font-bold text-white mt-1">Same-Day Dispatch</div>
-          <p class="text-xs text-slate-400 mt-1">Red cargo tempo delivery across Mundra town &amp; port area.</p>
+        <div class="rounded-2xl bg-gradient-to-br from-teal-950 to-deep p-5 border border-teal-500/20">
+          <div class="text-xs font-extrabold uppercase text-emerald-300">Godown Hub</div>
+          <div class="font-display text-lg font-bold text-white mt-1">Vardhaman Nagar</div>
+          <p class="text-xs text-sky-200/70 mt-1">Ready buffer stock at Old Port Road for urgent same-day orders.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 6. INTERACTIVE BULK & SHOP SUPPLY INQUIRY BUILDER (NO CART) ==================== -->
-  <section id="inquiry" class="py-16 sm:py-24 bg-midnight relative overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(124,58,237,0.16),transparent_55%)] pointer-events-none"></div>
+  <!-- ==================== 6. INTERACTIVE BULK & EVENT WATER RATE INQUIRY BUILDER ==================== -->
+  <section id="inquiry" class="py-16 sm:py-24 bg-deep relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,210,255,0.12),transparent_55%)] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lime-500/15 text-lime-300 border border-lime-500/30 text-xs font-extrabold uppercase tracking-wider">
-          <i data-lucide="clipboard-list" class="w-3.5 h-3.5"></i> Direct Distributor Deal • No Online Payment
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 text-aqua border border-cyan-400/30 text-xs font-extrabold uppercase tracking-wider">
+          <i data-lucide="clipboard-list" class="w-3.5 h-3.5"></i> Direct Wholesale Deal • No Online Payment
         </span>
         <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
-          Quick Bulk &amp; Shop Rate Inquiry
+          Quick Water Bottle Wholesale Rate Inquiry
         </h2>
-        <p class="text-slate-400 text-sm sm:text-base mt-2">
-          Select the beverages and approximate case quantity you need. Generate an instant inquiry summary to copy or send directly via Justdial / WhatsApp.
+        <p class="text-sky-100/75 text-sm sm:text-base mt-2">
+          Select the bottle sizes and approximate case quantity you require. Generate an instant wholesale quote request to copy or send directly via Justdial.
         </p>
       </div>
 
       <div class="grid lg:grid-cols-12 gap-8 items-start">
         <!-- Left: Interactive Selection Form -->
-        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 border border-white/10 space-y-6">
-          <!-- Step 1: Select Beverages -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 border border-cyan-500/20 space-y-6">
+          <!-- Step 1: Select Water Bottle Sizes -->
           <div>
-            <label class="block text-xs font-extrabold uppercase tracking-wider text-amber-300 mb-3">
-              1. Select Beverage Brands (Tap to Toggle)
+            <label class="block text-xs font-extrabold uppercase tracking-wider text-aqua mb-3">
+              1. Select Water Bottle / Jar Sizes (Tap to Toggle)
             </label>
-            <div id="brand-checkboxes" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div id="pack-checkboxes" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <!-- Populated by JS -->
             </div>
           </div>
 
-          <!-- Step 2: Order Type & Quantity -->
+          <!-- Step 2: Buyer Type & Quantity -->
           <div class="grid sm:grid-cols-2 gap-4">
             <div>
-              <label for="inquiry-type" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+              <label for="inquiry-type" class="block text-xs font-extrabold uppercase tracking-wider text-sky-200 mb-2">
                 2. Buyer Category
               </label>
-              <select id="inquiry-type" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-orange-400">
-                <option value="Retail Kirana / Cold Drink Shop">Retail Kirana / Cold Drink Shop</option>
-                <option value="Hotel / Restaurant / Canteen">Hotel / Restaurant / Canteen</option>
-                <option value="Wedding / Party / Event Bulk">Wedding / Party / Event Bulk</option>
-                <option value="Corporate / Industrial Office">Corporate / Industrial Office</option>
+              <select id="inquiry-type" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-ocean border border-cyan-500/25 text-white text-sm font-semibold focus:outline-none focus:border-aqua">
+                <option value="Retail Kirana / General Store">Retail Kirana / General Store</option>
+                <option value="Hotel / Restaurant / Dhaba">Hotel / Restaurant / Dhaba</option>
+                <option value="Wedding / Party / Event Catering">Wedding / Party / Event Catering</option>
+                <option value="Port / Logistics / Corporate Office">Port / Logistics / Corporate Office</option>
               </select>
             </div>
 
             <div>
-              <label for="inquiry-qty" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
-                3. Estimated Case Quantity
+              <label for="inquiry-qty" class="block text-xs font-extrabold uppercase tracking-wider text-sky-200 mb-2">
+                3. Estimated Case / Jar Quantity
               </label>
-              <select id="inquiry-qty" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-orange-400">
-                <option value="5 – 10 Cases (Trial / Small Shop)">5 – 10 Cases (Trial / Small Shop)</option>
-                <option value="10 – 25 Cases (Regular Shop Supply)" selected>10 – 25 Cases (Regular Shop Supply)</option>
-                <option value="25 – 50 Cases (Wholesale / Event)">25 – 50 Cases (Wholesale / Event)</option>
-                <option value="50+ Cases (Mega Event / Distributor Rate)">50+ Cases (Mega Event / Distributor Rate)</option>
+              <select id="inquiry-qty" onchange="updateInquiryPreview()" class="w-full px-4 py-3 rounded-xl bg-ocean border border-cyan-500/25 text-white text-sm font-semibold focus:outline-none focus:border-aqua">
+                <option value="10 – 25 Cases (Shop / Small Event)">10 – 25 Cases (Shop / Small Event)</option>
+                <option value="25 – 50 Cases (Regular Wholesale Supply)" selected>25 – 50 Cases (Regular Wholesale Supply)</option>
+                <option value="50 – 100 Cases (Wedding / Bulk Order)">50 – 100 Cases (Wedding / Bulk Order)</option>
+                <option value="100+ Cases (Tempo Load / Best Wholesale Rate)">100+ Cases (Tempo Load / Best Wholesale Rate)</option>
               </select>
             </div>
           </div>
 
-          <!-- Step 3: Shop Name & Area -->
+          <!-- Step 3: Shop Name & Delivery Area -->
           <div class="grid sm:grid-cols-2 gap-4">
             <div>
-              <label for="inquiry-shop" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
-                4. Your Shop / Event Name
+              <label for="inquiry-shop" class="block text-xs font-extrabold uppercase tracking-wider text-sky-200 mb-2">
+                4. Your Shop / Office / Event Name
               </label>
-              <input id="inquiry-shop" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Jay Ambe Cold Drinks" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-orange-400" />
+              <input id="inquiry-shop" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Shreeji Hotel / Patel Kirana" class="w-full px-4 py-3 rounded-xl bg-ocean border border-cyan-500/25 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-aqua" />
             </div>
 
             <div>
-              <label for="inquiry-area" class="block text-xs font-extrabold uppercase tracking-wider text-slate-300 mb-2">
+              <label for="inquiry-area" class="block text-xs font-extrabold uppercase tracking-wider text-sky-200 mb-2">
                 5. Delivery Area in Mundra
               </label>
-              <input id="inquiry-area" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Baroi / Old Port Road / Adani Road" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-orange-400" />
+              <input id="inquiry-area" type="text" oninput="updateInquiryPreview()" placeholder="e.g., Baroi / Old Port Road / Adani Port" class="w-full px-4 py-3 rounded-xl bg-ocean border border-cyan-500/25 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-aqua" />
             </div>
           </div>
         </div>
 
         <!-- Right: Generated Inquiry Summary & Direct Actions -->
-        <div class="lg:col-span-5 bg-gradient-to-br from-violet-950/90 via-surface to-orange-950/60 rounded-3xl p-6 sm:p-8 border border-violet-500/30 shadow-2xl space-y-5">
+        <div class="lg:col-span-5 bg-gradient-to-br from-sky-950 via-ocean to-blue-950 rounded-3xl p-6 sm:p-8 border border-cyan-400/35 shadow-2xl space-y-5">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-violet-300">Ready-to-Send Inquiry</span>
-            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300">Direct Deal</span>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-aqua">Ready-to-Send Quote Note</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300">Wholesale Rate</span>
           </div>
 
-          <h3 class="font-display text-xl font-extrabold text-white">Your Wholesale Inquiry Note</h3>
+          <h3 class="font-display text-xl font-extrabold text-white">Your Water Supply Inquiry</h3>
 
           <!-- Live Message Preview Box -->
-          <div class="bg-midnight/90 rounded-2xl p-4 border border-white/10">
-            <pre id="inquiry-preview-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-200 leading-relaxed"></pre>
+          <div class="bg-ocean/90 rounded-2xl p-4 border border-cyan-500/20">
+            <pre id="inquiry-preview-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-sky-100 leading-relaxed"></pre>
           </div>
 
           <!-- Copy & Justdial Action Buttons -->
           <div class="space-y-3">
-            <button onclick="copyInquiryMessage()" id="copy-btn" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:brightness-110 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-orange-500/20 transition">
+            <button onclick="copyInquiryMessage()" id="copy-btn" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-aqua to-sky-400 hover:brightness-110 text-ocean font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 transition">
               <i data-lucide="copy" class="w-4 h-4"></i>
-              <span id="copy-btn-text">Copy Inquiry Message</span>
+              <span id="copy-btn-text">Copy Wholesale Inquiry</span>
             </button>
 
             <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
-              <span>Connect on Justdial / WhatsApp</span>
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>Contact on Justdial / WhatsApp</span>
             </a>
           </div>
 
-          <p class="text-[11px] text-slate-400 text-center">
-            Visit our godown at <strong class="text-slate-200">Hariom Residency, Old Port Road</strong> or tap Justdial above to speak directly with <strong class="text-slate-200">Vishal V. Bhatiya</strong>.
+          <p class="text-[11px] text-sky-200/70 text-center">
+            Visit our godown at <strong class="text-white">Hariom Residency, Old Port Road</strong> or tap Justdial above to speak directly with <strong class="text-white">Vishal V. Bhatiya</strong>.
           </p>
         </div>
       </div>
@@ -566,23 +571,23 @@
   </section>
 
   <!-- ==================== 7. GOOGLE MAP LOCATION & GODOWN TIMINGS ==================== -->
-  <section id="location" class="py-16 sm:py-24 bg-surface/70 border-t border-white/10">
+  <section id="location" class="py-16 sm:py-24 bg-ocean border-t border-cyan-500/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/15 text-orange-300 border border-orange-500/30 text-xs font-extrabold uppercase tracking-wider">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 text-aqua border border-cyan-400/30 text-xs font-extrabold uppercase tracking-wider">
           <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Godown &amp; Agency Location
         </span>
         <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">
           Visit Krishna Agency in Vardhaman Nagar
         </h2>
-        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+        <p class="text-sky-100/75 mt-2 text-sm sm:text-base">
           Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra-370421, Gujarat.
         </p>
       </div>
 
       <div class="grid lg:grid-cols-12 gap-8 items-stretch">
         <!-- Embedded Google Map -->
-        <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-midnight min-h-[360px]">
+        <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-cyan-500/20 shadow-2xl bg-deep min-h-[360px]">
           <iframe
             title="Krishna Agency Vardhaman Nagar Mundra Google Maps"
             src="https://maps.google.com/maps?q=Hariom+Residency,+Near+Post+Office,+Old+Port+Road,+Vardhaman+Nagar,+Mundra,+Gujarat+370421&t=&z=16&ie=UTF8&iwloc=&output=embed"
@@ -595,48 +600,48 @@
         </div>
 
         <!-- Agency Details Card -->
-        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 border border-white/10 flex flex-col justify-between space-y-6">
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 border border-cyan-500/20 flex flex-col justify-between space-y-6">
           <div class="space-y-5">
             <div>
               <h3 class="font-display text-2xl font-black text-white">KRISHNA AGENCY</h3>
-              <p class="font-gujarati text-sm font-bold text-amber-400 mt-0.5">ક્રિષ્ના એજન્સી — બેવરેજ ડિસ્ટ્રીબ્યુટર</p>
+              <p class="font-gujarati text-sm font-bold text-aqua mt-0.5">ક્રિષ્ના એજન્સી — પેકેજ્ડ ડ્રિંકિંગ વોટર હોલસેલર</p>
             </div>
 
             <div class="space-y-4 text-sm">
               <div class="flex items-start gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-aqua flex items-center justify-center shrink-0">
                   <i data-lucide="map-pin" class="w-5 h-5"></i>
                 </div>
                 <div>
                   <div class="font-bold text-white">Warehouse &amp; Office Address</div>
-                  <div class="text-slate-300 mt-0.5">Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra - 370421, Kutch, Gujarat</div>
+                  <div class="text-sky-100/80 mt-0.5">Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra - 370421, Kutch, Gujarat</div>
                 </div>
               </div>
 
               <div class="flex items-start gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-violet-500/15 text-violet-400 flex items-center justify-center shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-sky-300 flex items-center justify-center shrink-0">
                   <i data-lucide="user-check" class="w-5 h-5"></i>
                 </div>
                 <div>
-                  <div class="font-bold text-white">Distributor Contact</div>
-                  <div class="text-slate-300 mt-0.5">Vishal V. Bhatiya (<span class="text-violet-300">@vishal.v.bhatiya</span>)</div>
+                  <div class="font-bold text-white">Proprietor</div>
+                  <div class="text-sky-100/80 mt-0.5">Vishal V. Bhatiya (<span class="text-aqua">@vishal.v.bhatiya</span>)</div>
                 </div>
               </div>
 
               <div class="flex items-start gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
                   <i data-lucide="clock" class="w-5 h-5"></i>
                 </div>
                 <div class="flex-1">
-                  <div class="font-bold text-white mb-1.5">Dispatch &amp; Godown Hours</div>
-                  <div class="bg-midnight/80 rounded-xl p-3 border border-white/10 space-y-1.5 text-xs">
+                  <div class="font-bold text-white mb-1.5">Godown &amp; Dispatch Timings</div>
+                  <div class="bg-ocean/80 rounded-xl p-3 border border-cyan-500/15 space-y-1.5 text-xs">
                     <div class="flex items-center justify-between">
-                      <span class="font-semibold text-slate-300">Monday – Saturday</span>
+                      <span class="font-semibold text-sky-100/80">Monday – Saturday</span>
                       <span class="font-bold text-emerald-400">8:00 AM – 8:30 PM</span>
                     </div>
-                    <div class="flex items-center justify-between border-t border-white/10 pt-1.5">
-                      <span class="font-semibold text-slate-300">Sunday</span>
-                      <span class="font-bold text-amber-400">On-Call Event Dispatch</span>
+                    <div class="flex items-center justify-between border-t border-cyan-500/15 pt-1.5">
+                      <span class="font-semibold text-sky-100/80">Sunday</span>
+                      <span class="font-bold text-aqua">On-Call Event Dispatch</span>
                     </div>
                   </div>
                 </div>
@@ -645,12 +650,12 @@
           </div>
 
           <!-- Action Buttons -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-            <a href="https://www.google.com/maps/search/?api=1&query=Hariom+Residency+Old+Port+Road+Vardhaman+Nagar+Mundra+370421" target="_blank" rel="noopener" class="sm:col-span-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:brightness-110 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">
+          <div class="grid grid-cols-1 gap-3 pt-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=Hariom+Residency+Old+Port+Road+Vardhaman+Nagar+Mundra+370421" target="_blank" rel="noopener" class="py-3.5 px-4 rounded-xl bg-gradient-to-r from-aqua to-cobalt hover:brightness-110 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">
               <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
             </a>
-            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="sm:col-span-2 py-3 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 font-bold text-sm flex items-center justify-center gap-2 transition">
-              <i data-lucide="external-link" class="w-4 h-4 text-orange-400"></i> Call / Message on Justdial Listing
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-cyan-400/20 font-bold text-sm flex items-center justify-center gap-2 transition">
+              <i data-lucide="external-link" class="w-4 h-4 text-aqua"></i> Call / WhatsApp via Justdial Listing
             </a>
           </div>
         </div>
@@ -659,40 +664,40 @@
   </section>
 
   <!-- ==================== 8. FOOTER ==================== -->
-  <footer class="bg-black text-slate-400 pt-14 pb-8 border-t border-white/10">
+  <footer class="bg-[#020A13] text-sky-100/70 pt-14 pb-8 border-t border-cyan-500/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-cyan-500/15">
         <!-- Brand Info -->
         <div class="md:col-span-5 space-y-3">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600 to-orange-500 text-white flex items-center justify-center font-display font-black text-lg">K</div>
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-aqua to-cobalt text-white flex items-center justify-center font-display font-black text-lg">K</div>
             <div>
               <div class="font-display font-extrabold text-white text-lg">KRISHNA AGENCY</div>
-              <div class="font-gujarati text-xs font-bold text-amber-400">ક્રિષ્ના એજન્સી • મુન્દ્રા</div>
+              <div class="font-gujarati text-xs font-bold text-aqua">ક્રિષ્ના એજન્સી • પેકેજ્ડ વોટર હોલસેલર</div>
             </div>
           </div>
-          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
-            Authorized wholesale &amp; event distributor for Reliance Campa Cola, Campa Orange, Campa Lemon, Spinner Sports Drink &amp; packaged drinking water in Mundra, Kutch, Gujarat.
+          <p class="text-sm text-sky-100/65 leading-relaxed max-w-md">
+            Exclusive wholesale &amp; event distributor for ISI &amp; FSSAI certified packaged drinking water bottles (200ml, 250ml, 500ml, 1L, 2L PET cases &amp; 20L water jars) in Mundra, Kutch, Gujarat.
           </p>
         </div>
 
         <!-- Quick Links -->
         <div class="md:col-span-3 space-y-2.5 text-sm">
           <div class="font-bold text-white mb-3">Quick Links</div>
-          <div><a href="#home" class="hover:text-orange-400 transition">Home</a></div>
-          <div><a href="#lineup" class="hover:text-orange-400 transition">Beverage Lineup</a></div>
-          <div><a href="#fleet" class="hover:text-orange-400 transition">Fleet &amp; Wholesale</a></div>
-          <div><a href="#inquiry" class="hover:text-orange-400 transition">Bulk Rate Inquiry</a></div>
-          <div><a href="#location" class="hover:text-orange-400 transition">Google Map Location</a></div>
+          <div><a href="#home" class="hover:text-aqua transition">Home</a></div>
+          <div><a href="#lineup" class="hover:text-aqua transition">Water Bottle Sizes</a></div>
+          <div><a href="#fleet" class="hover:text-aqua transition">Supply &amp; Fleet</a></div>
+          <div><a href="#inquiry" class="hover:text-aqua transition">Bulk Rate Inquiry</a></div>
+          <div><a href="#location" class="hover:text-aqua transition">Google Map Location</a></div>
         </div>
 
         <!-- Location & Directory -->
         <div class="md:col-span-4 space-y-2.5 text-sm">
           <div class="font-bold text-white mb-3">Godown &amp; Directory</div>
           <p>Hariom Residency, Near Post Office, Old Port Road, Vardhaman Nagar, Mundra - 370421, Gujarat</p>
-          <p class="text-slate-300">Opens 8:00 AM • Mon–Sat</p>
+          <p class="text-sky-200">Opens 8:00 AM • Mon–Sat</p>
           <div class="pt-2">
-            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-orange-500 hover:text-slate-950 text-white text-xs font-bold transition">
+            <a href="https://www.justdial.com/Mundra/Krishna-Agency-Near-Post-Office-Vardhaman-Nagar/9999P2838-2838-231018043327-M6E7_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-aqua hover:text-ocean text-white text-xs font-bold transition">
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Official Justdial Listing
             </a>
           </div>
@@ -700,10 +705,10 @@
       </div>
 
       <!-- Bottom Copyright & Prominent Areex Cloud Team Credit -->
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sky-100/65">
         <div>© 2026 Krishna Agency (ક્રિષ્ના એજન્સી), Mundra. All rights reserved.</div>
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-violet-500/40 text-slate-200 shadow-md">
-          <i data-lucide="code-2" class="w-4 h-4 text-orange-400"></i>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-deep border border-cyan-400/35 text-sky-100 shadow-md">
+          <i data-lucide="code-2" class="w-4 h-4 text-aqua"></i>
           <span>Website Made by <strong class="text-white font-extrabold tracking-wide">Areex Cloud Team</strong></span>
         </div>
       </div>
@@ -712,17 +717,17 @@
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
-    // ---------- 1. ANIMATED FIZZY CARBONATION BUBBLES ----------
-    function createFizzBubbles() {
+    // ---------- 1. ANIMATED PURE WATER BUBBLES ----------
+    function createWaterBubbles() {
       const container = document.getElementById('bubble-container');
       if (!container) return;
       const count = 24;
       for (let i = 0; i < count; i++) {
         const bubble = document.createElement('span');
-        bubble.className = 'fizz-bubble';
-        const size = Math.floor(Math.random() * 14) + 5; // 5px to 18px
+        bubble.className = 'water-bubble';
+        const size = Math.floor(Math.random() * 14) + 5;
         const left = Math.random() * 100;
-        const duration = (Math.random() * 7) + 6; // 6s to 13s
+        const duration = (Math.random() * 7) + 6;
         const delay = Math.random() * 6;
         bubble.style.width = `${size}px`;
         bubble.style.height = `${size}px`;
@@ -733,185 +738,226 @@
       }
     }
 
-    // ---------- 2. HERO FLAVOR SWITCHER DATA & LOGIC ----------
-    const HERO_FLAVORS = {
-      cola: {
-        badge: 'Reliance Campa Classic',
-        title: 'Campa Cola Classic',
-        packs: '200ml • 500ml • 1L • 2L PET & 250ml Cans',
-        glow1: 'bg-violet-600/35',
-        glow2: 'bg-fuchsia-600/25',
-        spotlight: 'bg-violet-600/50',
-        cardBorder: 'border-violet-500/40 shadow-violet-900/40',
-        btnActive: 'bg-violet-600 text-white border-violet-400 shadow-lg shadow-violet-600/30',
-        bottleFill: '#4c1d95',
-        labelFill: '#7c3aed',
-        capFill: '#f59e0b',
-        labelText: 'CAMPA',
-        subText: 'COLA'
+    // ---------- 2. HERO WATER PACK-SIZE SWITCHER DATA & LOGIC ----------
+    const HERO_PACKS = {
+      mini: {
+        badge: 'Weddings, Meetings & Travel',
+        title: '200ml / 250ml Event Bottles',
+        packs: '30 or 48 Bottles / Shrink-Wrapped Case • Zero-Wastage',
+        glow1: 'bg-sky-400/30',
+        glow2: 'bg-cyan-500/25',
+        spotlight: 'bg-sky-400/45',
+        cardBorder: 'border-sky-400/40 shadow-sky-950/60',
+        btnActive: 'bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30',
+        type: 'mini',
+        volText: '200ml',
+        subText: 'EVENT'
       },
-      orange: {
-        badge: 'Tangy Citrus Blast',
-        title: 'Campa Orange Fizzy',
-        packs: '200ml Party Pack • 500ml • 1L • 2L Family PET',
-        glow1: 'bg-orange-600/35',
-        glow2: 'bg-amber-500/25',
-        spotlight: 'bg-orange-500/50',
-        cardBorder: 'border-orange-500/40 shadow-orange-900/40',
-        btnActive: 'bg-orange-500 text-slate-950 border-orange-300 shadow-lg shadow-orange-500/30',
-        bottleFill: '#ea580c',
-        labelFill: '#ff6b00',
-        capFill: '#7c3aed',
-        labelText: 'CAMPA',
-        subText: 'ORANGE'
+      handy: {
+        badge: 'Fast-Moving Retail Counter Pack',
+        title: '500ml Handy Water Bottle',
+        packs: '24 Bottles / Case • Kirana Shops, Cafes & Offices',
+        glow1: 'bg-cyan-400/30',
+        glow2: 'bg-blue-500/25',
+        spotlight: 'bg-cyan-400/45',
+        cardBorder: 'border-cyan-400/40 shadow-cyan-950/60',
+        btnActive: 'bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30',
+        type: 'bottle',
+        volText: '500ml',
+        subText: 'PURE'
       },
-      lemon: {
-        badge: 'Crisp Lime Refreshment',
-        title: 'Campa Lemon Zing',
-        packs: '200ml • 500ml • 1L • 2L Chilled Cases',
-        glow1: 'bg-lime-500/30',
-        glow2: 'bg-emerald-500/25',
-        spotlight: 'bg-lime-500/45',
-        cardBorder: 'border-lime-500/40 shadow-lime-900/40',
-        btnActive: 'bg-lime-400 text-slate-950 border-lime-200 shadow-lg shadow-lime-500/30',
-        bottleFill: '#65a30d',
-        labelFill: '#84cc16',
-        capFill: '#ffffff',
-        labelText: 'CAMPA',
-        subText: 'LEMON'
+      standard: {
+        badge: 'Most Popular Wholesale Case',
+        title: '1 Litre Standard Water Bottle',
+        packs: '12 Bottles / Case • Hotels, Restaurants & Retail Stores',
+        glow1: 'bg-aqua/25',
+        glow2: 'bg-cobalt/30',
+        spotlight: 'bg-aqua/40',
+        cardBorder: 'border-cyan-400/40 shadow-cyan-950/60',
+        btnActive: 'bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30',
+        type: 'bottle',
+        volText: '1 LITRE',
+        subText: 'RO+UV'
       },
-      spinner: {
-        badge: 'Electrolyte Sports Drink',
-        title: 'Spinner Sports Hydration',
-        packs: 'Nitro • Lemon • Orange • 250ml & 500ml Cases',
-        glow1: 'bg-cyan-500/35',
-        glow2: 'bg-blue-600/25',
-        spotlight: 'bg-cyan-500/50',
-        cardBorder: 'border-cyan-500/40 shadow-cyan-900/40',
-        btnActive: 'bg-cyan-400 text-slate-950 border-cyan-200 shadow-lg shadow-cyan-500/30',
-        bottleFill: '#0e7490',
-        labelFill: '#06b6d4',
-        capFill: '#f97316',
-        labelText: 'SPINNER',
-        subText: 'SPORTS'
+      family: {
+        badge: 'Highway & Family Pack',
+        title: '2 Litre Family Water Bottle',
+        packs: '9 Bottles / Case • Travel, Dining & Home Gatherings',
+        glow1: 'bg-blue-500/30',
+        glow2: 'bg-indigo-500/25',
+        spotlight: 'bg-blue-400/45',
+        cardBorder: 'border-blue-400/40 shadow-blue-950/60',
+        btnActive: 'bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30',
+        type: 'large',
+        volText: '2 LITRE',
+        subText: 'FAMILY'
+      },
+      jar: {
+        badge: 'Offices, Factories & Port Supply',
+        title: '20 Litre Bulk Water Jar',
+        packs: 'Heavy-Duty Dispenser Can • Mundra Port, Banks & Canteens',
+        glow1: 'bg-teal-400/30',
+        glow2: 'bg-cyan-500/25',
+        spotlight: 'bg-teal-400/45',
+        cardBorder: 'border-teal-400/40 shadow-teal-950/60',
+        btnActive: 'bg-aqua text-ocean border-cyan-200 shadow-lg shadow-cyan-500/30',
+        type: 'jar',
+        volText: '20 LITRE',
+        subText: 'BULK JAR'
       }
     };
 
-    function renderBottleSVG(f) {
+    function renderWaterSVG(p) {
+      if (p.type === 'jar') {
+        return `
+          <svg class="w-32 h-40 drop-shadow-[0_14px_24px_rgba(0,210,255,0.35)]" viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Jar Neck & Cap -->
+            <rect x="47" y="8" width="26" height="12" rx="3" fill="#0066FF" />
+            <rect x="44" y="20" width="32" height="10" rx="2" fill="#38BDF8" />
+            <!-- Shoulders -->
+            <path d="M44 30H76L92 48H28L44 30Z" fill="url(#waterGrad)" stroke="#7DD3FC" stroke-width="1.5"/>
+            <!-- Main 20L Jar Body with Ribs -->
+            <rect x="26" y="48" width="68" height="98" rx="12" fill="url(#waterGrad)" stroke="#7DD3FC" stroke-width="1.8" />
+            <line x1="26" y1="70" x2="94" y2="70" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+            <line x1="26" y1="124" x2="94" y2="124" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+            <!-- Label Band -->
+            <rect x="26" y="76" width="68" height="42" fill="#0284C7" fill-opacity="0.88" />
+            <text x="60" y="95" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="12">${p.volText}</text>
+            <text x="60" y="109" text-anchor="middle" fill="#BAE6FD" font-family="Outfit, sans-serif" font-weight="800" font-size="8" letter-spacing="1">${p.subText}</text>
+            <defs>
+              <linearGradient id="waterGrad" x1="26" y1="30" x2="94" y2="146" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#38BDF8" stop-opacity="0.55"/>
+                <stop offset="1" stop-color="#0369A1" stop-opacity="0.8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        `;
+      }
+
+      const w = p.type === 'large' ? 46 : (p.type === 'mini' ? 36 : 40);
+      const x = (100 - w) / 2;
+      const h = p.type === 'mini' ? 96 : 112;
+      const y = p.type === 'mini' ? 50 : 35;
+
       return `
-        <svg class="w-28 h-40 drop-shadow-[0_14px_24px_rgba(0,0,0,0.65)]" viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Cap -->
-          <rect x="41" y="6" width="18" height="10" rx="3" fill="${f.capFill}" />
+        <svg class="w-28 h-40 drop-shadow-[0_14px_24px_rgba(0,210,255,0.35)]" viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Blue Tamper-Evident Cap -->
+          <rect x="41" y="${y - 29}" width="18" height="10" rx="3" fill="#00D2FF" />
           <!-- Neck -->
-          <path d="M43 16H57L62 36H38L43 16Z" fill="${f.bottleFill}" opacity="0.9" />
-          <!-- Bottle Body -->
-          <rect x="30" y="35" width="40" height="112" rx="14" fill="${f.bottleFill}" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" />
+          <path d="M43 ${y - 19}H57L62 ${y + 1}H38L43 ${y - 19}Z" fill="url(#petGrad)" />
+          <!-- Crystal Clear PET Body -->
+          <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="13" fill="url(#petGrad)" stroke="#BAE6FD" stroke-width="1.6" />
           <!-- Gloss Highlight -->
-          <rect x="35" y="42" width="5" height="96" rx="2.5" fill="rgba(255,255,255,0.25)" />
-          <!-- Brand Label Wrap -->
-          <rect x="30" y="64" width="40" height="44" fill="${f.labelFill}" />
-          <text x="50" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="10.5" letter-spacing="0.5">${f.labelText}</text>
-          <text x="50" y="97" text-anchor="middle" fill="#FEF08A" font-family="Outfit, sans-serif" font-weight="800" font-size="8" letter-spacing="1">${f.subText}</text>
-          <!-- Fizz Bubbles inside bottle -->
-          <circle cx="58" cy="50" r="2" fill="rgba(255,255,255,0.5)" />
-          <circle cx="62" cy="122" r="2.5" fill="rgba(255,255,255,0.45)" />
-          <circle cx="46" cy="132" r="1.8" fill="rgba(255,255,255,0.45)" />
+          <rect x="${x + 5}" y="${y + 8}" width="5" height="${h - 16}" rx="2.5" fill="rgba(255,255,255,0.45)" />
+          <!-- Aqua Label Wrap -->
+          <rect x="${x}" y="${y + 28}" width="${w}" height="42" fill="#0284C7" fill-opacity="0.9" />
+          <text x="50" y="${y + 47}" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="10.5" letter-spacing="0.4">${p.volText}</text>
+          <text x="50" y="${y + 60}" text-anchor="middle" fill="#E0F2FE" font-family="Outfit, sans-serif" font-weight="800" font-size="7.5" letter-spacing="1">${p.subText}</text>
+          <!-- Pure Water Droplet Icons Inside -->
+          <circle cx="58" cy="${y + 15}" r="2.2" fill="rgba(255,255,255,0.65)" />
+          <circle cx="61" cy="${y + 82}" r="2.5" fill="rgba(255,255,255,0.55)" />
+          <circle cx="45" cy="${y + 90}" r="1.8" fill="rgba(255,255,255,0.55)" />
+          <defs>
+            <linearGradient id="petGrad" x1="30" y1="20" x2="70" y2="150" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#7DD3FC" stop-opacity="0.5"/>
+              <stop offset="1" stop-color="#0284C7" stop-opacity="0.75"/>
+            </linearGradient>
+          </defs>
         </svg>
       `;
     }
 
-    function selectHeroFlavor(key) {
-      const f = HERO_FLAVORS[key];
-      if (!f) return;
+    function selectHeroPack(key) {
+      const p = HERO_PACKS[key];
+      if (!p) return;
 
-      document.getElementById('stage-badge').textContent = f.badge;
-      document.getElementById('stage-title').textContent = f.title;
-      document.getElementById('stage-packs').textContent = f.packs;
-      document.getElementById('stage-graphic').innerHTML = renderBottleSVG(f);
+      document.getElementById('stage-badge').textContent = p.badge;
+      document.getElementById('stage-title').textContent = p.title;
+      document.getElementById('stage-packs').textContent = p.packs;
+      document.getElementById('stage-graphic').innerHTML = renderWaterSVG(p);
 
-      document.getElementById('hero-glow-1').className = `glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full ${f.glow1} blur-[120px] pointer-events-none`;
-      document.getElementById('hero-glow-2').className = `glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full ${f.glow2} blur-[130px] pointer-events-none`;
-      document.getElementById('stage-spotlight').className = `glow-transition absolute w-48 h-48 rounded-full ${f.spotlight} blur-2xl`;
-      document.getElementById('hero-stage-card').className = `glow-transition relative glass-card rounded-3xl border ${f.cardBorder} p-6 sm:p-7 shadow-2xl`;
+      document.getElementById('hero-glow-1').className = `glow-transition absolute -top-24 -left-24 w-96 h-96 rounded-full ${p.glow1} blur-[120px] pointer-events-none`;
+      document.getElementById('hero-glow-2').className = `glow-transition absolute top-1/3 -right-24 w-96 h-96 rounded-full ${p.glow2} blur-[130px] pointer-events-none`;
+      document.getElementById('stage-spotlight').className = `glow-transition absolute w-48 h-48 rounded-full ${p.spotlight} blur-2xl`;
+      document.getElementById('hero-stage-card').className = `glow-transition relative glass-card rounded-3xl border ${p.cardBorder} p-6 sm:p-7 shadow-2xl`;
 
-      // Update flavor buttons
-      document.querySelectorAll('.flavor-btn').forEach(btn => {
-        btn.className = 'flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center bg-white/5 text-slate-300 border-white/10 hover:bg-white/10';
+      document.querySelectorAll('.pack-btn').forEach(btn => {
+        btn.className = 'pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center bg-white/5 text-sky-200 border-white/10 hover:bg-white/10';
       });
-      const activeBtn = document.getElementById(`btn-flavor-${key}`);
+      const activeBtn = document.getElementById(`btn-pack-${key}`);
       if (activeBtn) {
-        activeBtn.className = `flavor-btn py-2.5 px-2 rounded-xl text-xs font-extrabold border transition text-center ${f.btnActive}`;
+        activeBtn.className = `pack-btn py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center ${p.btnActive}`;
       }
     }
 
-    // ---------- 3. BEVERAGE LINEUP CATALOG ----------
-    const BEVERAGE_LINEUP = [
+    // ---------- 3. WHOLESALE WATER BOTTLE CATALOG ----------
+    const WATER_LINEUP = [
       {
-        id: 'Campa Cola (200ml / 500ml / 1L / 2L)',
-        name: 'Campa Cola Classic',
-        category: 'campa',
-        tag: 'Best Seller',
-        gradient: 'from-violet-700 via-purple-800 to-slate-900',
-        accentText: 'text-violet-300',
-        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9', '250ml Cans'],
-        desc: 'Iconic bold cola fizz available in every retail & event pack size for shops and functions.'
+        id: '1 Litre Packaged Water (12 Bottles / Case)',
+        name: '1 Litre Standard PET Case',
+        category: 'retail',
+        tag: 'Top Seller',
+        gradient: 'from-sky-600 via-blue-800 to-ocean',
+        accentText: 'text-aqua',
+        specs: ['12 Bottles / Case', 'ISI & FSSAI Certified', 'RO+UV+Ozonized'],
+        desc: 'Our highest-selling wholesale water bottle case for retail kirana stores, hotels, restaurants, and highway outlets.'
       },
       {
-        id: 'Campa Orange (200ml / 500ml / 1L / 2L)',
-        name: 'Campa Orange Zing',
-        category: 'campa',
-        tag: 'High Demand',
-        gradient: 'from-orange-600 via-amber-700 to-slate-900',
-        accentText: 'text-orange-300',
-        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9'],
-        desc: 'Vibrant, tangy citrus orange sparkle loved across kirana stores, hotels & family gatherings.'
-      },
-      {
-        id: 'Campa Lemon (200ml / 500ml / 1L / 2L)',
-        name: 'Campa Lemon Fizz',
-        category: 'campa',
-        tag: 'Summer Favorite',
-        gradient: 'from-lime-600 via-emerald-800 to-slate-900',
-        accentText: 'text-lime-300',
-        packs: ['200ml x 30', '500ml x 24', '1L x 15', '2L x 9'],
-        desc: 'Crisp, clear lime refreshment—ideal mixer and cooling drink for Kutch summers.'
-      },
-      {
-        id: 'Spinner Sports Drink (Nitro / Lemon / Orange)',
-        name: 'Spinner Sports Drink',
-        category: 'sports',
-        tag: 'Energy & Hydration',
-        gradient: 'from-cyan-600 via-sky-800 to-slate-900',
+        id: '500ml Handy Water (24 Bottles / Case)',
+        name: '500ml Handy Retail Case',
+        category: 'retail',
+        tag: 'Fast Moving',
+        gradient: 'from-cyan-600 via-sky-800 to-ocean',
         accentText: 'text-cyan-300',
-        packs: ['250ml Tray', '500ml Case', 'Nitro & Citrus'],
-        desc: 'Electrolyte-packed hydration drink formulated for active workers, port staff & youth.'
+        specs: ['24 Bottles / Case', 'Compact Grip PET', 'Tamper-Proof Seal'],
+        desc: 'Convenient single-serve 500ml water bottles ideal for cold drink counters, offices, clinics, and daily commuters.'
       },
       {
-        id: 'Packaged Drinking Water & Club Soda',
-        name: 'Packaged Water & Soda',
-        category: 'bulk',
-        tag: 'Events & Offices',
-        gradient: 'from-blue-600 via-indigo-800 to-slate-900',
+        id: '200ml / 250ml Event Water (30 / 48 Bottles / Case)',
+        name: '200ml & 250ml Event Mini Case',
+        category: 'events',
+        tag: 'Wedding Favorite',
+        gradient: 'from-indigo-600 via-blue-900 to-ocean',
         accentText: 'text-sky-300',
-        packs: ['250ml Event', '500ml Case', '1L Case', '20L Jar'],
-        desc: 'Hygienically sealed drinking water cases and strong club soda for weddings & offices.'
+        specs: ['30 or 48 Bottles / Case', 'Zero-Wastage Size', 'Event Tempo Drop'],
+        desc: 'Pocket-sized pure water bottles specially stocked for weddings, receptions, corporate conferences, and social gatherings.'
       },
       {
-        id: 'Wedding & Event Mixed Beverage Combo',
-        name: 'Wedding & Event Combo Pack',
+        id: '2 Litre Family Water (9 Bottles / Case)',
+        name: '2 Litre Family & Travel Case',
+        category: 'retail',
+        tag: 'High Capacity',
+        gradient: 'from-blue-600 via-indigo-900 to-ocean',
+        accentText: 'text-blue-300',
+        specs: ['9 Bottles / Case', 'Heavy-Duty PET', 'Mineral Balanced'],
+        desc: 'Large 2-litre sealed bottles preferred by families, travellers, banquet tables, and residential societies.'
+      },
+      {
+        id: '20 Litre Bulk Dispenser Water Jar',
+        name: '20 Litre Bulk Dispenser Jar',
         category: 'bulk',
-        tag: 'Custom Mix',
-        gradient: 'from-rose-600 via-violet-800 to-slate-900',
-        accentText: 'text-rose-300',
-        packs: ['200ml Mixed Cases', '2L Banquet Packs', 'Tempo Drop'],
-        desc: 'Assorted Campa Cola, Orange, Lemon & Water cases delivered directly to your venue.'
+        tag: 'Office & Port Supply',
+        gradient: 'from-teal-600 via-cyan-900 to-ocean',
+        accentText: 'text-emerald-300',
+        specs: ['20L Sealed Jar', 'Dispenser Compatible', 'Scheduled Delivery'],
+        desc: 'Hygienically washed and sealed 20-litre water cans for Mundra Port offices, banks, factories, and warehouses.'
+      },
+      {
+        id: '5 Litre Bulk Handy Water Can (4 Cans / Case)',
+        name: '5 Litre Handy Water Can',
+        category: 'bulk',
+        tag: 'Easy Carry Handle',
+        gradient: 'from-sky-700 via-slate-800 to-ocean',
+        accentText: 'text-aqua',
+        specs: ['5L Handle Jar', '4 Cans / Master Pack', 'Long Shelf Life'],
+        desc: 'Portable 5-litre purified water cans with built-in carry handle for guest houses, site offices, and home backup.'
       }
     ];
 
-    let selectedBrands = new Set([
-      'Campa Cola (200ml / 500ml / 1L / 2L)',
-      'Campa Orange (200ml / 500ml / 1L / 2L)',
-      'Spinner Sports Drink (Nitro / Lemon / Orange)'
+    let selectedPacks = new Set([
+      '1 Litre Packaged Water (12 Bottles / Case)',
+      '500ml Handy Water (24 Bottles / Case)',
+      '200ml / 250ml Event Water (30 / 48 Bottles / Case)'
     ]);
 
     function renderLineup(filter = 'all') {
@@ -919,32 +965,32 @@
       if (!grid) return;
 
       const items = filter === 'all'
-        ? BEVERAGE_LINEUP
-        : BEVERAGE_LINEUP.filter(b => b.category === filter);
+        ? WATER_LINEUP
+        : WATER_LINEUP.filter(w => w.category === filter);
 
       grid.innerHTML = items.map(item => `
-        <div class="glass-card rounded-3xl border border-white/10 hover:border-white/25 transition overflow-hidden flex flex-col justify-between group">
+        <div class="glass-card rounded-3xl border border-cyan-500/20 hover:border-aqua/50 transition overflow-hidden flex flex-col justify-between group">
           <div>
-            <!-- Colorful Banner Header -->
+            <!-- Aquatic Gradient Card Header -->
             <div class="bg-gradient-to-br ${item.gradient} p-6 relative overflow-hidden">
               <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-black/35 text-white border border-white/15">
+                <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-ocean/50 text-white border border-white/15">
                   ${item.tag}
                 </span>
-                <span class="text-xs font-bold ${item.accentText}">Wholesale Case</span>
+                <span class="text-xs font-bold ${item.accentText}">Wholesale Pack</span>
               </div>
               <h3 class="font-display text-2xl font-black text-white leading-tight">${item.name}</h3>
             </div>
 
             <!-- Card Body -->
             <div class="p-6 space-y-4">
-              <p class="text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+              <p class="text-sm text-sky-100/80 leading-relaxed">${item.desc}</p>
 
-              <!-- Pack Size Badges -->
+              <!-- Case Specs Badges -->
               <div>
-                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Available Case Sizes:</div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-sky-300/70 mb-2">Pack &amp; Quality Specs:</div>
                 <div class="flex flex-wrap gap-1.5">
-                  ${item.packs.map(p => `<span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-bold text-slate-200">${p}</span>`).join('')}
+                  ${item.specs.map(s => `<span class="px-2.5 py-1 rounded-lg bg-ocean/80 border border-cyan-500/20 text-xs font-bold text-sky-100">${s}</span>`).join('')}
                 </div>
               </div>
             </div>
@@ -952,9 +998,9 @@
 
           <!-- Footer Action -->
           <div class="px-6 pb-6">
-            <button onclick="addBrandToInquiry('${item.id}')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-gradient-to-r hover:from-orange-500 hover:to-amber-500 text-white hover:text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 border border-white/10 transition">
+            <button onclick="addPackToInquiry('${item.id}')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-gradient-to-r hover:from-aqua hover:to-sky-400 text-white hover:text-ocean font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 border border-cyan-400/20 transition">
               <i data-lucide="plus-circle" class="w-4 h-4"></i>
-              <span>Select for Bulk Rate Inquiry</span>
+              <span>Select for Wholesale Rate Quote</span>
             </button>
           </div>
         </div>
@@ -965,23 +1011,23 @@
 
     function filterLineup(category, btnEl) {
       document.querySelectorAll('.lineup-tab').forEach(btn => {
-        btn.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-surface text-slate-300 hover:bg-white/10 border border-white/10 whitespace-nowrap';
+        btn.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ocean text-sky-200 hover:bg-white/10 border border-cyan-500/20 whitespace-nowrap';
       });
-      btnEl.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-violet-600 to-orange-500 text-white shadow-md whitespace-nowrap';
+      btnEl.className = 'lineup-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-aqua to-cobalt text-white shadow-md whitespace-nowrap';
       renderLineup(category);
     }
 
     // ---------- 4. INTERACTIVE BULK INQUIRY BUILDER ----------
-    function renderBrandCheckboxes() {
-      const container = document.getElementById('brand-checkboxes');
+    function renderPackCheckboxes() {
+      const container = document.getElementById('pack-checkboxes');
       if (!container) return;
 
-      container.innerHTML = BEVERAGE_LINEUP.map(item => {
-        const isChecked = selectedBrands.has(item.id);
+      container.innerHTML = WATER_LINEUP.map(item => {
+        const isChecked = selectedPacks.has(item.id);
         return `
-          <button type="button" onclick="toggleBrandSelection('${item.id}')" class="p-3 rounded-xl border text-left text-xs font-bold flex items-center justify-between gap-2 transition ${isChecked ? 'bg-violet-600/25 border-violet-400 text-white' : 'bg-midnight/80 border-white/10 text-slate-400 hover:border-white/25'}">
+          <button type="button" onclick="togglePackSelection('${item.id}')" class="p-3 rounded-xl border text-left text-xs font-bold flex items-center justify-between gap-2 transition ${isChecked ? 'bg-cyan-500/20 border-aqua text-white' : 'bg-ocean/80 border-cyan-500/15 text-sky-200/75 hover:border-cyan-400/40'}">
             <span class="truncate">${item.name}</span>
-            <span class="w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${isChecked ? 'bg-orange-500 text-slate-950' : 'bg-white/10 text-transparent'}">
+            <span class="w-4 h-4 rounded-md flex items-center justify-center shrink-0 ${isChecked ? 'bg-aqua text-ocean font-black' : 'bg-white/10 text-transparent'}">
               ✓
             </span>
           </button>
@@ -989,19 +1035,19 @@
       }).join('');
     }
 
-    function toggleBrandSelection(brandId) {
-      if (selectedBrands.has(brandId)) {
-        selectedBrands.delete(brandId);
+    function togglePackSelection(packId) {
+      if (selectedPacks.has(packId)) {
+        selectedPacks.delete(packId);
       } else {
-        selectedBrands.add(brandId);
+        selectedPacks.add(packId);
       }
-      renderBrandCheckboxes();
+      renderPackCheckboxes();
       updateInquiryPreview();
     }
 
-    function addBrandToInquiry(brandId) {
-      selectedBrands.add(brandId);
-      renderBrandCheckboxes();
+    function addPackToInquiry(packId) {
+      selectedPacks.add(packId);
+      renderPackCheckboxes();
       updateInquiryPreview();
       document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
     }
@@ -1012,22 +1058,22 @@
       const shop = document.getElementById('inquiry-shop').value.trim() || 'Not specified';
       const area = document.getElementById('inquiry-area').value.trim() || 'Mundra';
 
-      const brandsList = selectedBrands.size > 0
-        ? Array.from(selectedBrands).map(b => `• ${b}`).join('\n')
-        : '• Please share complete Campa & Spinner wholesale rate list';
+      const packsList = selectedPacks.size > 0
+        ? Array.from(selectedPacks).map(p => `• ${p}`).join('\n')
+        : '• Please share complete Packaged Drinking Water wholesale rate list';
 
       const message = `Hello Krishna Agency (Mundra),
-I want wholesale/bulk beverage rates for:
+I want wholesale/bulk Packaged Drinking Water bottle rates for:
 
-Buyer Type: ${type}
+Buyer Category: ${type}
 Shop / Event: ${shop}
 Delivery Area: ${area}
 Estimated Qty: ${qty}
 
-Required Beverages:
-${brandsList}
+Required Water Packs:
+${packsList}
 
-Please share best distributor case rates & dispatch timing.`;
+Please share best wholesale case rates & tempo dispatch timing.`;
 
       document.getElementById('inquiry-preview-text').textContent = message;
     }
@@ -1044,7 +1090,7 @@ Please share best distributor case rates & dispatch timing.`;
       const btnText = document.getElementById('copy-btn-text');
       btnText.textContent = 'Copied! Paste on Justdial / WhatsApp';
       setTimeout(() => {
-        btnText.textContent = 'Copy Inquiry Message';
+        btnText.textContent = 'Copy Wholesale Inquiry';
       }, 2800);
     }
 
@@ -1066,8 +1112,8 @@ Please share best distributor case rates & dispatch timing.`;
         dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
       } else {
         text.textContent = 'Opens at 8:00 AM';
-        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30';
-        dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-cyan-500/20 text-aqua border border-cyan-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-aqua';
       }
     }
 
@@ -1077,10 +1123,10 @@ Please share best distributor case rates & dispatch timing.`;
 
     // ---------- 6. INITIALIZATION ----------
     window.addEventListener('DOMContentLoaded', () => {
-      createFizzBubbles();
-      selectHeroFlavor('cola');
+      createWaterBubbles();
+      selectHeroPack('standard');
       renderLineup('all');
-      renderBrandCheckboxes();
+      renderPackCheckboxes();
       updateInquiryPreview();
       updateLiveStatus();
       lucide.createIcons();
